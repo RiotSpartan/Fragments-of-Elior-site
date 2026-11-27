@@ -26,10 +26,10 @@
           </p>
         </div>
 
-        <ul class="nav-links">
+        <ul class="nav-links" id="primary-navigation">
           <li><a href="#story">Story</a></li>
           <li><a href="#property">Property</a></li>
-          <li><a href="#incident">Incident</a></li>
+          <li><a href="official-record.html">Incident</a></li>
           <li><a href="characters.html">Residents</a></li>
           <li><a href="#rooms">Rooms</a></li>
           <li><a href="#objects">Objects</a></li>
@@ -42,6 +42,7 @@
           class="menu-toggle"
           type="button"
           aria-label="Toggle navigation"
+          aria-controls="primary-navigation"
           aria-expanded="false"
         >
           &#9776;
@@ -106,8 +107,7 @@
       <section
         id="story"
         class="section archive-band story-band"
-        aria-labelledby="story-title"
-      >
+          aria-labelledby="story-title">
         <div class="container story-layout">
           <div class="archive-copy story-copy">
             <p class="section-tag">The Story</p>
@@ -178,14 +178,17 @@
               reflect the documentation currently authorized for release.
             </p>
 
-            <nav
-              class="record-navigation"
-              aria-label="Explore property records"
-            >
-              <a href="#incident" class="btn primary-btn">Official Record</a>
-              <a href="#unofficial-record" class="btn property-secondary-btn"
-                >Unofficial Record</a
-              >
+            <nav class="record-navigation"
+                aria-label="Explore property records">
+
+              <a href="mansion.html" class="btn primary-btn">
+                Explore Property Record
+              </a>
+
+              <a href="#records" class="btn property-secondary-btn">
+                Examine the Records
+              </a>
+
             </nav>
           </div>
 
@@ -252,298 +255,90 @@
       </section>
       <!--End of Pg3-->
 
-      <section id="incident" class="section incident-section">
-        <div class="container">
-          <div class="official-report">
-            <header class="official-report-header">
-              <p class="section-tag">Official Record / Case 846</p>
-              <p class="report-agency">Ashford County Police Department</p>
-              <h2>Official Incident Report</h2>
-              <p class="report-subtitle">
-                Original Residential Incident — Blackthorn Manor
-              </p>
-            </header>
+      <!-- Records Archive Directory -->
+<section id="records"
+    class="section archive-band records-archive-section"
+    aria-labelledby="records-title">
 
-            <dl class="report-metadata">
-              <div class="report-field">
-                <dt>Classification</dt>
-                <dd>Double Homicide–Suicide</dd>
-              </div>
+    <div class="container">
 
-              <div class="report-field">
-                <dt>Incident Date</dt>
-                <dd>November 19, 2020</dd>
-              </div>
+        <div class="related-records-header">
+            <p class="section-tag">
+                Archive Directory / Case 846
+            </p>
 
-              <div class="report-field">
-                <dt>Responsible Party</dt>
-                <dd>Marcus Blackthorn</dd>
-              </div>
+            <h2 id="records-title">The Surviving Records</h2>
 
-              <div class="report-field">
-                <dt>Case Status</dt>
-                <dd>Closed</dd>
-              </div>
-
-              <div class="report-field">
-                <dt>Homicide Victims</dt>
-                <dd>Julia Blackthorn; Elior Blackthorn</dd>
-              </div>
-
-              <div class="report-field">
-                <dt>Location</dt>
-                <dd>Blackthorn Manor</dd>
-              </div>
-
-              <div class="report-field report-field-wide">
-                <dt>Official Finding</dt>
-                <dd>
-                  Following an investigation into the deaths of three members of
-                  the Blackthorn household on November 19, 2020, the Ashford
-                  County Police Department determined that Marcus Blackthorn was
-                  responsible for the deaths of Julia Blackthorn and Elior
-                  Blackthorn before subsequently taking his own life. The
-                  incident was officially classified as a double
-                  homicide–suicide.
-                </dd>
-              </div>
-
-              <div class="report-field report-field-wide">
-                <dt>Investigative Conclusion</dt>
-                <dd>
-                  <p>
-                    Investigators reviewed physical evidence recovered from the
-                    residence, forensic examination results, and statements
-                    obtained during the investigation. The collected findings
-                    were evaluated to establish the circumstances surrounding
-                    the deaths of the three household members. Following review
-                    of the available investigative materials, the department
-                    determined that the evidence sufficiently supported the
-                    established classification and attribution of
-                    responsibility. The investigation was formally concluded,
-                    and Case 846 was designated closed. No further investigative
-                    action was authorized.
-                  </p>
-                  <p>
-                    FINAL DISPOSITION: CLOSED — NO FURTHER INVESTIGATIVE ACTION
-                    AUTHORIZED
-                  </p>
-                </dd>
-              </div>
-            </dl>
-
-            <div class="report-introduction">
-              <h3>Investigative Overview</h3>
-              <p>
-                The Ashford County Police Department initiated an investigation
-                following a reported incident involving members of the
-                Blackthorn household at Blackthorn Manor.
-              </p>
-              <p>
-                Investigators documented evidence of a violent domestic
-                confrontation. Statements collected during the investigation
-                provided conflicting accounts of the circumstances preceding the
-                event. Subsequent review identified discrepancies between
-                portions of the testimony and physical evidence.
-              </p>
-              <p>
-                The following summary reflects information retained within the
-                surviving official case record. Certain investigative materials
-                remain restricted or unavailable.
-              </p>
-            </div>
-
-            <div class="official-report-grid">
-              <article class="report-entry">
-                <span class="report-number">01 / Incident Summary</span>
-                <h3>Initial Investigation</h3>
-                <p>
-                  Authorities responded to Blackthorn Manor following a reported
-                  disturbance involving members of the Blackthorn household.
-                  Upon arrival, officers secured the residence and initiated a
-                  preliminary examination of the scene.
-                </p>
-                <p>
-                  The initial investigation documented evidence of a violent
-                  confrontation within the residence, resulting in the deaths of
-                  three household members. Physical evidence was collected, the
-                  scene was photographed, and relevant findings were entered
-                  into the official investigative record.
-                </p>
-                <p>
-                  The incident was subsequently referred for further forensic
-                  examination and investigative review to establish the
-                  circumstances surrounding the deaths.
-                </p>
-              </article>
-
-              <article class="report-entry">
-                <span class="report-number">02 / Persons Involved</span>
-                <h3>Household Records</h3>
-                <p>
-                  The investigation identified Marcus Blackthorn, Julia
-                  Blackthorn, and a minor child identified as Elior among the
-                  individuals associated with the incident.
-                </p>
-                <p>
-                  Statements concerning the relationships between household
-                  members and their activities preceding the incident were
-                  entered into the investigative record.
-                </p>
-                <p>
-                  Portions of these statements remain restricted from public
-                  examination.
-                </p>
-              </article>
-
-              <article class="report-entry">
-                <span class="report-number">03 / Evidence Review</span>
-                <h3>Physical Findings</h3>
-                <p>
-                  Investigators recovered a bladed instrument and documented
-                  injuries sustained during the incident. Physical evidence,
-                  scene photographs, and forensic findings were entered into the
-                  investigative record. The collected materials were reviewed in
-                  conjunction with available statements and used to establish
-                  the department's final determination. Detailed forensic
-                  documentation remains restricted from public examination.
-                </p>
-              </article>
-
-              <article class="report-entry">
-                <span class="report-number">04 / Case Disposition</span>
-                <h3>Investigative Determination</h3>
-                <p>
-                  The Ashford County Police Department concluded its
-                  investigation following review of the available physical
-                  evidence, forensic documentation, and recorded statements.
-                </p>
-                <p>
-                  The findings were determined sufficient to support the
-                  classification of double homicide–suicide, with Marcus
-                  Blackthorn identified as the responsible party.
-                </p>
-                <p>
-                  The case was formally closed. Supplemental materials
-                  referenced within the original investigative index remain
-                  subject to applicable archival restrictions and disclosure
-                  limitations.
-                </p>
-              </article>
-            </div>
-
-            <section
-              class="report-public-records"
-              aria-labelledby="public-records-title"
-            >
-              <h3 id="public-records-title">Public Records &amp; Disclosure</h3>
-
-              <p>
-                The following disclosure summary identifies the availability of
-                investigative records associated with Case Reference 846. Access
-                to certain materials remains subject to departmental
-                authorization and archival restrictions.
-              </p>
-
-              <div class="public-record-entry record-available">
-                <span class="record-status">Available</span>
-                <h4>Publicly Available Records</h4>
-                <p>
-                  The incident classification, final investigative
-                  determination, and administrative case disposition have been
-                  approved for public disclosure. These materials constitute the
-                  department's official account of the incident.
-                </p>
-              </div>
-
-              <div class="public-record-entry record-restricted">
-                <span class="record-status">Access Restricted</span>
-                <h4>Restricted Investigative Materials</h4>
-                <p>
-                  Detailed witness statements, forensic examination reports, and
-                  selected photographic documentation remain subject to
-                  restricted access and have not been authorized for public
-                  disclosure. Requests for access are subject to departmental
-                  review.
-                </p>
-              </div>
-
-              <div class="public-record-entry record-unavailable">
-                <span class="record-status">Not Available</span>
-                <h4>Supplemental Case Materials</h4>
-                <p>
-                  The original case index identifies supplemental statements,
-                  investigative correspondence, and supporting documentation
-                  that are not present within the accessible archive.
-                </p>
-                <p>
-                  The current location and administrative disposition of these
-                  materials have not been established.
-                </p>
-                <p class="records-notice">
-                  <strong>Records Notice:</strong>
-                  Discrepancies in the availability of supplemental case
-                  materials do not constitute grounds for reconsideration of the
-                  department's final investigative determination. Case Reference
-                  846 remains administratively closed.
-                </p>
-              </div>
-            </section>
-
-            <footer class="official-report-footer">
-              <div>
-                <strong>Archive Notice</strong>
-                <p>
-                  This document constitutes an abbreviated public disclosure of
-                  Case Reference 846 and does not represent the complete
-                  investigative file. Information contained herein reflects the
-                  department's official determination at the time of case
-                  closure.
-                </p>
-              </div>
-
-              <a href="#residents" class="btn secondary-btn">
-                Review Associated Persons
-              </a>
-            </footer>
-          </div>
+            <p>
+                The circumstances surrounding the Blackthorn
+                Manor incident remain documented across
+                multiple archival sources. Not all accounts
+                are in agreement.
+            </p>
         </div>
-      </section>
 
-      <!--Secton 4-->
+        <div class="related-records-grid">
 
-      <section
-        id="unofficial-record"
-        class="section archive-band unofficial-record-section"
-        aria-labelledby="unofficial-title"
-      >
-        <div class="container">
-          <p class="section-tag">Unofficial Record / Disputed Accounts</p>
-          <h2 id="unofficial-title">The record is not the whole story.</h2>
-          <p>
-            Following the administrative closure of Case Reference 846, a subsequent review identified 
-            inconsistencies within the surviving investigative record that warranted further examination.
-          </p>
-          <p>
-            Discrepancies between recorded statements, physical findings, and the department's final 
-            determination raised questions regarding the completeness and reliability of the original investigation.
-          </p>
-          <p>
-            Materials contained within this archive represent recovered documentation, supplemental observations, 
-            and investigative correspondence not included within the official public disclosure.
-          </p>
-          <p>
-            These materials have not been formally acknowledged by the Ashford County Police Department. 
-            The official classification of the incident remains unchanged.
-          </p>
-          <p class="unofficial-note">
-            Supplemental documents are being prepared for archival review.
-          </p>
-          <a href="#incident" class="btn property-secondary-btn"
-            >Compare Official Findings</a
-          >
+            <!-- Official Record -->
+            <article class="related-record-card archive-official">
+
+                <p class="related-record-category">
+                    Ashford County Police Department
+                </p>
+
+                <h3>Official Record</h3>
+
+                <p class="archive-record-status">
+                    Case Status: Closed
+                </p>
+
+                <p>
+                    Examine the official investigative
+                    findings, incident classification,
+                    and administrative disposition
+                    of Case Reference 846.
+                </p>
+
+                <a href="official-record.html"
+                    class="related-record-link">
+                    Access Official Record
+                    <span aria-hidden="true">&rarr;</span>
+                </a>
+
+            </article>
+
+            <!-- Unofficial Record -->
+            <article class="related-record-card archive-unofficial">
+
+                <p class="related-record-category">
+                    Independent Investigation
+                </p>
+
+                <h3>Unofficial Record</h3>
+
+                <p class="archive-record-status">
+                    Status: Unresolved
+                </p>
+
+                <p>
+                    Examine recovered documentation,
+                    disputed findings, and discrepancies
+                    not addressed within the official
+                    investigative record.
+                </p>
+
+                <a href="unofficial-record.html"
+                    class="related-record-link">
+                    Access Unofficial Record
+                    <span aria-hidden="true">&rarr;</span>
+                </a>
+
+            </article>
+
         </div>
-      </section>
+
+    </div>
+</section>
 
       <!--End of Section 4-->
       <!-- Family Archive Section -->

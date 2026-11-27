@@ -1,3 +1,4 @@
+
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const navItems = document.querySelectorAll(".nav-links a");
@@ -25,6 +26,16 @@ if (menuToggle && navLinks) {
 
     if (clickedOutsideMenu && clickedOutsideButton) {
       closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (
+      event.key === "Escape" &&
+      navLinks.classList.contains("active")
+    ) {
+      closeMenu();
+      menuToggle.focus();
     }
   });
 }
