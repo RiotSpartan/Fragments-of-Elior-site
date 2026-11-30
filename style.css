@@ -3806,6 +3806,320 @@ body > header {
   margin-top: 12px;
 }
 
+/* ========================================
+   UNOFFICIAL RECORD PAGE
+   ======================================== */
+
+/* Page Layout */
+
+.unofficial-record-section {
+    background: linear-gradient(
+        180deg,
+        #101011 0%,
+        #0d0d0f 100%
+    );
+    min-height: 100vh;
+}
+
+.unofficial-report {
+    background-color: #171718;
+    border: 1px solid rgba(197, 161, 106, 0.25);
+    padding: clamp(24px, 4vw, 48px);
+}
+
+/* Investigative Header */
+
+.unofficial-report-header {
+    padding-bottom: 32px;
+    border-bottom: 1px solid rgba(197, 161, 106, 0.25);
+}
+
+.investigation-source {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #a9a9a9;
+    margin-bottom: 16px;
+}
+
+.unofficial-report-header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    color: #f7f0e4;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.investigation-subtitle {
+    font-size: 1rem;
+    color: #b5b5b5;
+    line-height: 1.7;
+}
+
+/* Investigative Metadata */
+
+.investigation-metadata {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+    margin-top: 32px;
+    border-top: 1px solid rgba(197, 161, 106, 0.2);
+}
+
+.investigation-field {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(197, 161, 106, 0.2);
+}
+
+.investigation-field dt {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #c5a16a;
+    margin-bottom: 8px;
+}
+
+.investigation-field dd {
+    margin: 0;
+    font-size: 1rem;
+    color: #f7f0e4;
+    line-height: 1.6;
+}
+
+.investigation-field .investigation-status {
+    color: #cb7777;
+}
+/* Investigative Statement */
+
+.investigation-statement {
+    margin-top: 28px;
+    padding: 12px 0 12px 20px;
+    border-left: 3px solid #c5a16a;
+    font-size: 1rem;
+    font-style: italic;
+    line-height: 1.8;
+    color: #b5b5b5;
+}
+
+/* Investigative Introduction */
+
+.investigation-introduction {
+    padding: 36px 0;
+    border-bottom: 1px solid rgba(197, 161, 106, 0.25);
+}
+
+.investigation-introduction h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: #f7f0e4;
+    margin-bottom: 24px;
+}
+
+.investigation-introduction > p:not(.section-tag) {
+    max-width: 85ch;
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #d0d0d0;
+    margin-bottom: 20px;
+}
+
+.investigation-signature {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(197, 161, 106, 0.15);
+}
+
+.investigation-signature p {
+    font-family: 'Cinzel', serif;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #c5a16a;
+}
+
+/* Investigative Entries */
+
+.investigation-entry {
+    padding: 36px 0;
+    border-bottom: 1px solid rgba(197, 161, 106, 0.25);
+}
+
+.investigation-entry-header {
+    margin-bottom: 24px;
+}
+
+.investigation-entry h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: #f7f0e4;
+    line-height: 1.3;
+}
+
+.investigation-entry h3 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    color: #c5a16a;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.investigation-entry > p {
+    max-width: 85ch;
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #d0d0d0;
+    margin-bottom: 20px;
+}
+
+.investigation-entry > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Supporting Documents */
+
+.investigation-document {
+    margin: 28px 0;
+    padding: clamp(20px, 3vw, 32px);
+    background-color: #111112;
+    border: 1px solid rgba(197, 161, 106, 0.3);
+}
+
+.document-header {
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(197, 161, 106, 0.2);
+}
+
+.document-header > .document-reference {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #c5a16a;
+    margin-bottom: 10px;
+}
+
+.document-header h4 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: #f7f0e4;
+    line-height: 1.4;
+}
+
+/* Supporting Document Metadata */
+
+.document-metadata {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 0;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(197, 161, 106, 0.2);
+}
+
+.document-metadata dt {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #a9a9a9;
+    margin-bottom: 8px;
+}
+
+.document-metadata dd {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #d0d0d0;
+    overflow-wrap: anywhere;
+}
+
+/* Supporting Document Content */
+
+.document-content {
+    margin: 24px 0;
+    padding: 12px 0 12px 20px;
+    border-left: 3px solid #9c8b6b;
+}
+
+.document-content p {
+    margin: 0;
+    font-size: 1rem;
+    font-style: italic;
+    line-height: 1.8;
+    color: #d0d0d0;
+}
+
+.document-content p + p {
+    margin-top: 16px;
+}
+
+.investigation-document > .document-verification {
+    max-width: none;
+    margin: 0;
+    padding-top: 16px;
+    border-top: 1px solid rgba(197, 161, 106, 0.2);
+    font-size: 0.8rem;
+    color: #cb7777;
+    line-height: 1.6;
+}
+.investigation-document > .document-verification.document-verified {
+    color: #a9a9a9;
+}
+
+
+/* Investigation Interview Transcripts */
+
+.interview-transcript {
+    padding: 28px 0;
+}
+
+.interview-turn {
+    margin-bottom: 24px;
+}
+
+.interview-turn:last-child {
+    margin-bottom: 0;
+}
+
+.interview-turn > .interview-speaker {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #c5a16a;
+    margin-bottom: 8px;
+}
+
+.interview-turn > p:not(.interview-speaker) {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #d0d0d0;
+    margin: 0;
+}
+
+.interview-turn > p:not(.interview-speaker)
++ p:not(.interview-speaker) {
+    margin-top: 16px;
+}
+
+.transcript-omission {
+    margin: 32px 0;
+    padding: 16px 0;
+    border-top: 1px solid rgba(197, 161, 106, 0.2);
+    border-bottom: 1px solid rgba(197, 161, 106, 0.2);
+    font-size: 0.8rem;
+    font-style: italic;
+    line-height: 1.6;
+    text-align: center;
+    color: #a9a9a9;
+}
+
+
 /* Responsive report layout */
 
 
@@ -3861,6 +4175,75 @@ body > header {
   .report-field {
     padding: 16px;
   }
+  .investigation-metadata {
+    grid-template-columns: 1fr;
+  }
+
+  .investigation-field {
+    padding: 16px 0;
+  }
+
+  .investigation-statement {
+    padding-left: 16px;
+  }
+  /* Unofficial Record - Investigative Entries */
+
+  .investigation-entry {
+    padding: 28px 0;
+  }
+
+  .investigation-entry h3 {
+    margin-top: 24px;
+  }
+
+  .investigation-document {
+    margin: 24px 0;
+    padding: 20px;
+  }
+
+  .document-metadata {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .document-content {
+    padding-left: 16px;
+  }
+  .interview-transcript {
+    padding: 20px 0;
+  }
+
+  .interview-turn {
+    margin-bottom: 20px;
+  }
+
+  .transcript-omission {
+    margin: 24px 0;
+    padding: 12px 0;
+  }
+}
+
+
+/* Document Redactions */
+
+.document-redaction {
+    display: inline-block;
+    padding: 3px 12px;
+    background-color: #000;
+    color: #a9a9a9;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    line-height: 1.5;
+    user-select: none;
+}
+
+/* Restricted Document Classification */
+
+.document-metadata .document-restricted {
+    color: #cb7777;
+    font-weight: 600;
 }
 
 
