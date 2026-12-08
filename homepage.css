@@ -1,0 +1,194 @@
+/* Homepage-specific additions; load after style.css. */
+.homepage .hero-description p { margin: 0 0 1rem; line-height: 1.75; }
+.homepage .hero-description p:first-child, .homepage .hero-description .hero-closing { color: #b8a574; font-style: italic; }
+.homepage .home-intro { max-width: 760px; margin: 16px 0 28px; color: #cfc8bd; line-height: 1.8; }
+.homepage .home-record-grid, .homepage .home-dev-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.homepage .home-dev-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.homepage .home-panel { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: clamp(20px,3vw,32px); background: linear-gradient(135deg,#191816,#121214); border: 1px solid rgba(184,165,116,.3); border-top: 3px solid #b8a574; }
+.homepage .home-panel h3 { font-family: Cinzel,serif; color: #f3eee5; font-size: 1.4rem; }
+.homepage .home-panel p { line-height: 1.75; }
+.homepage .home-panel .btn { margin-top: auto; }
+.homepage .home-record-status { color: #b8a574; border-block: 1px solid rgba(184,165,116,.2); padding: 10px 0; width: 100%; }
+.homepage .disputed { border-color: #8b1e1f; }
+.homepage .home-closing { color: #b8a574; font-style: italic; text-align: center; margin-top: 28px; }
+.homepage .home-manor { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; margin-top: 28px; }
+.homepage .home-manor figure { margin: 0; border: 1px solid rgba(184,165,116,.3); }
+.homepage .home-manor img { display: block; width: 100%; height: auto; }
+.homepage .home-manor figcaption { padding: 12px; color: #b8a574; font-size: .8rem; }
+.homepage .home-manor-features { display: grid; gap: 10px; margin: 24px 0; }
+.homepage .home-manor-features span { padding: 12px; border-left: 2px solid #8b1e1f; background: #191816; color: #b8a574; }
+.homepage .home-fragment-grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 12px; }
+.homepage .home-fragment { display: grid; justify-items: center; gap: 12px; padding: 22px 8px; background: #191816; border: 1px solid rgba(184,165,116,.3); color: #b8a574; }
+.homepage .home-fragment strong { font: 600 2rem Cinzel,serif; }
+.homepage .home-fragment span { font-size: .7rem; text-transform: uppercase; letter-spacing: 1px; }
+.homepage .home-fragment.disputed { border-color: #8b1e1f; color: #d47d7e; }
+.homepage #unofficial-record, .homepage main > section { scroll-margin-top: 100px; }
+@media(max-width: 900px) { .homepage .home-fragment-grid { grid-template-columns: repeat(4,minmax(0,1fr)); } .homepage .home-dev-grid { grid-template-columns: 1fr; } }
+@media(max-width: 700px) { .homepage .home-record-grid, .homepage .home-manor { grid-template-columns: 1fr; } .homepage .home-fragment-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+/* Full-width Property Description */
+
+.property-description {
+    grid-column: 1 / -1;
+    padding: 30px;
+    background: #18181d;
+    border: 1px solid rgba(184, 165, 116, 0.25);
+    border-radius: 8px;
+}
+
+.property-description .listing-note {
+    margin: 0;
+    padding: 0;
+    border: none;
+    line-height: 1.85;
+    font-size: 0.95rem;
+}
+
+.property-description .listing-note + .listing-note {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(184, 165, 116, 0.15);
+}
+
+@media (max-width: 680px) {
+    .property-description {
+        padding: 20px;
+    }
+}
+/* Fragment Registry - Development Status */
+
+.homepage .home-fragment {
+    position: relative;
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.homepage .home-fragment:hover {
+    transform: translateY(-6px);
+    border-color: #b8a574;
+    background: #24211c;
+    box-shadow: 0 8px 24px rgba(184, 165, 116, 0.15);
+}
+
+/* Corrupted Fragment Hover */
+
+.homepage .home-fragment.disputed:hover {
+    border-color: #a32627;
+    background: #241819;
+    box-shadow: 0 8px 24px rgba(163, 38, 39, 0.2);
+}
+
+/* Work in Progress Tag */
+
+.homepage .home-fragment .fragment-development-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    padding: 8px 4px;
+    margin-top: 4px;
+    border: 1px solid rgba(201, 154, 86, 0.35);
+    background: rgba(201, 154, 86, 0.06);
+    color: #c99a56;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow:
+    0 0 5px rgba(255, 140, 0, 0.6),
+    0 0 10px rgba(255, 100, 0, 0.4);
+
+    animation: status-flicker 4s infinite;
+}
+
+/* Development Status Indicator */
+
+.fragment-development-status::before {
+    content: "";
+    width: 5px;
+    height: 5px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #ff9b26;
+
+    box-shadow:
+        0 0 5px #ff8c00,
+        0 0 11px rgba(255, 100, 0, 0.8);
+
+    animation: status-pulse 1.8s ease-in-out infinite;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .homepage .home-fragment {
+        transition: none;
+    }
+
+    .homepage .home-fragment:hover {
+        transform: none;
+    }
+}
+
+/* Independent Fragment Status Flickering */
+
+.home-fragment:nth-child(2) .fragment-development-status {
+    animation-delay: -0.6s;
+}
+
+.home-fragment:nth-child(3) .fragment-development-status {
+    animation-delay: -1.2s;
+}
+
+.home-fragment:nth-child(4) .fragment-development-status {
+    animation-delay: -1.8s;
+}
+
+.home-fragment:nth-child(5) .fragment-development-status {
+    animation-delay: -2.4s;
+}
+
+.home-fragment:nth-child(6) .fragment-development-status {
+    animation-delay: -3s;
+}
+
+.home-fragment:nth-child(7) .fragment-development-status {
+    animation-delay: -3.6s;
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .fragment-development-status,
+    .fragment-development-status::before {
+        animation: none !important;
+    }
+}
+
+/* Story Section Alignment */
+
+/* Story Section Alignment */
+
+.homepage .story-layout {
+    width: 90%;
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.homepage .story-copy {
+    width: 100%;
+    max-width: none;
+}
+
+.homepage .story-copy h2 {
+    max-width: none;
+}
+
+.homepage .story-copy p {
+    width: 100%;
+    max-width: none;
+}

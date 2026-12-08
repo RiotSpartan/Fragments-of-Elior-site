@@ -1,113 +1,110 @@
 ﻿<!doctype html>
+
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fragments of Elior | Archive Case File</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Fragments of Elior | Investigative Psychological Horror</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Montserrat:wght@300;400;600;700&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="homepage.css" rel="stylesheet" />
   </head>
-  <body class="archive-home">
+  <body class="archive-home homepage">
     <header>
-      <nav class="navbar" aria-label="Main navigation">
+      <nav aria-label="Main navigation" class="navbar">
         <div class="brand-lockup">
-          <a class="logo" href="#hero" aria-label="Fragments of Elior home"
-            ><img src="images/logo.png" alt="Fragments of Elior logo"
+          <a aria-label="Fragments of Elior home" class="logo" href="#hero"
+            ><img alt="Fragments of Elior logo" src="images/logo.png"
           /></a>
           <p class="status-tag" role="status">
-            <span class="status-light" aria-hidden="true"></span>
+            <span aria-hidden="true" class="status-light"></span>
             <span class="status-full">Work in progress</span>
             <span class="status-short">WIP</span>
           </p>
         </div>
-
-        <ul class="nav-links" id="primary-navigation">
+        <ul class="nav-links">
           <li><a href="#story">Story</a></li>
           <li><a href="#property">Property</a></li>
-          <li><a href="official-record.html">Incident</a></li>
-          <li><a href="characters.html">Residents</a></li>
+          <li><a href="#incident">Incident</a></li>
+          <li><a href="characters.html">Characters</a></li>
           <li><a href="#rooms">Rooms</a></li>
           <li><a href="#objects">Objects</a></li>
           <li><a href="#devlog">Dev Log</a></li>
           <li><a href="developer-record.html">Developer</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-
         <button
+          aria-expanded="false"
+          aria-label="Toggle navigation"
           class="menu-toggle"
           type="button"
-          aria-label="Toggle navigation"
-          aria-controls="primary-navigation"
-          aria-expanded="false"
         >
-          &#9776;
+          ☰
         </button>
       </nav>
     </header>
     <!--Main Section Pg1-->
     <main>
-      <section id="hero" class="hero archive-hero">
+      <section class="hero archive-hero" id="hero">
         <div class="archive-hero-panel">
           <p class="case-label">An Investigative Psychological Horror Game</p>
           <h1 class="title fragmented-title" data-text="Fragments of Elior">
             <span class="title-text">Fragments of Elior</span>
-            <span class="title-shard" aria-hidden="true"
+            <span aria-hidden="true" class="title-shard"
               >Fragments of Elior</span
             >
-            <span class="title-shard" aria-hidden="true"
+            <span aria-hidden="true" class="title-shard"
               >Fragments of Elior</span
             >
-            <span class="title-shard" aria-hidden="true"
+            <span aria-hidden="true" class="title-shard"
               >Fragments of Elior</span
             >
           </h1>
-
           <div class="hero-description">
             <p>Every home has a history. Some are better left undisturbed.</p>
-
             <p>
               When Felix Carter arrives at Blackthorn Manor to prepare the
               long-abandoned estate for its return to the market, he expects
               nothing more than a routine assignment. But as inconsistencies
-              begin to emerge within the property's history, Felix discovers
+              begin to emerge within the property’s history, Felix discovers
               that leaving Blackthorn Manor may no longer be within his control.
             </p>
-
             <p>
               Searching for answers, Felix begins piecing together fragments of
               the manor's history. Yet the more he uncovers, the less certain he
               becomes of what truly happened—and whether the evidence before him
               tells the whole story.
             </p>
-
             <p class="hero-closing">
               If you can no longer trust what you see, how can you trust what
               you find?
             </p>
           </div>
-
           <div class="hero-buttons">
-            <a href="#story" class="btn primary-btn">Enter the Story</a>
-            <a href="mansion.html" class="btn secondary-btn">Open Room Index</a>
+            <a class="btn primary-btn" href="#story">Enter the Story</a>
+            <a class="btn secondary-btn" href="mansion.html"
+              >Explore the Manor</a
+            >
           </div>
         </div>
-        <aside class="hero-case-card" aria-label="Current case status">
-          <span>Status</span>
-          <strong>Active / Incomplete</strong>
+        <aside aria-label="Archive status" class="hero-case-card">
+          <span>Archive Status</span>
+          <strong>Incomplete</strong>
           <p>The official report has been filed. The truth has not.</p>
         </aside>
       </section>
       <!--End of Pg1-->
       <!--Pg 2-->
       <section
-        id="story"
+        aria-labelledby="story-title"
         class="section archive-band story-band"
-          aria-labelledby="story-title">
+        id="story"
+      >
         <div class="container story-layout">
           <div class="archive-copy story-copy">
             <p class="section-tag">The Story</p>
@@ -139,24 +136,21 @@
             <p class="story-closing">
               Some histories are forgotten. Others are waiting to be remembered.
             </p>
-            <a href="#property" class="btn primary-btn">Explore the Property</a>
+            <a class="btn primary-btn" href="#property">Explore the Property</a>
           </div>
         </div>
       </section>
       <!--End of Pg2-->
-
       <!--Pg 3-->
       <section
-        id="property"
-        class="section archive-band property-band"
         aria-labelledby="property-title"
+        class="section archive-band property-band"
+        id="property"
       >
         <div class="container property-layout">
           <div class="archive-copy">
             <p class="section-tag">Property Record / Ashford County</p>
-
             <h2 id="property-title">Blackthorn Manor — Property Archive</h2>
-
             <p>
               Blackthorn Manor, located at 846 Veylcrest Trace in Ashford
               County, is a privately owned residential estate that has remained
@@ -164,57 +158,48 @@
               preliminary assessment in preparation for its return to the
               residential market.
             </p>
-
             <p>
               County records document the estate's historical occupancy,
               property assessments, and current listing status. Documentation
               relating to the incident preceding the property's vacancy is
               maintained within the associated incident records.
             </p>
-
             <p>
               Certain historical documents remain restricted or unavailable for
               public examination. The records accessible through this archive
               reflect the documentation currently authorized for release.
             </p>
-
-            <nav class="record-navigation"
-                aria-label="Explore property records">
-
-              <a href="mansion.html" class="btn primary-btn">
-                Explore Property Record
-              </a>
-
-              <a href="#records" class="btn property-secondary-btn">
-                Examine the Records
-              </a>
-
+            <nav
+              aria-label="Explore property records"
+              class="record-navigation"
+            >
+              <a class="btn primary-btn" href="official-record.html"
+                >Official Record</a
+              >
+              <a
+                class="btn property-secondary-btn"
+                href="unofficial-record.html"
+                >Unofficial Record</a
+              >
             </nav>
           </div>
-
-          <article class="property-file" aria-label="Archived property listing">
+          <article aria-label="Archived property listing" class="property-file">
             <div class="file-tab">Archived Listing / Pre-Market Assessment</div>
-
             <figure class="property-image">
               <img
-                src="images/mansion-placeholder.png"
                 alt="Archived exterior image placeholder for Blackthorn Manor"
+                src="images/mansion-placeholder.png"
               />
               <figcaption>
                 Archived exterior photograph / image pending replacement
               </figcaption>
             </figure>
-
             <p class="property-file-kicker">
               Ashford County · Residential Property Archive
             </p>
-
             <h3>Blackthorn Manor</h3>
-
             <p class="listing-address">846 Veylcrest Trace · Ashford County</p>
-
             <p class="property-setting">Private Mountainside Estate</p>
-
             <div class="listing-facts property-facts">
               <span><small>Occupancy</small>Vacant</span>
               <span><small>Last Occupied</small>2020</span>
@@ -223,14 +208,15 @@
               <span><small>Access</small>Authorized Only</span>
               <span><small>Setting</small>Wooded Ridge</span>
             </div>
+          </article>
 
+          <div class="property-description">
             <p class="listing-note">
               Situated along a secluded mountain ridge within Ashford County,
               Blackthorn Manor is a privately commissioned residential estate
               featuring contemporary architecture, expansive living
               accommodations, and modern amenities throughout.
             </p>
-
             <p class="listing-note">
               Accessible by a private drive enclosed by dense woodland, the
               residence occupies an elevated position overlooking the
@@ -238,430 +224,302 @@
               estate, providing outdoor recreational space and panoramic views
               of neighboring valleys and ridgelines.
             </p>
-
             <p class="listing-note">
               Originally constructed as a private family residence, the property
               has remained vacant since 2020. Preliminary assessments are
               underway to determine its condition and suitability for
               reintroduction to the residential market.
             </p>
-
             <p class="property-file-footnote">
               Archival summary · Interior dimensions, acreage, and asking price
               pending verification.
             </p>
-          </article>
+          </div>
         </div>
       </section>
       <!--End of Pg3-->
-
-      <!-- Records Archive Directory -->
-<section id="records"
-    class="section archive-band records-archive-section"
-    aria-labelledby="records-title">
-
-    <div class="container">
-
-        <div class="related-records-header">
-            <p class="section-tag">
-                Archive Directory / Case 846
-            </p>
-
-            <h2 id="records-title">The Surviving Records</h2>
-
-            <p>
-                The circumstances surrounding the Blackthorn
-                Manor incident remain documented across
-                multiple archival sources. Not all accounts
-                are in agreement.
-            </p>
-        </div>
-
-        <div class="related-records-grid">
-
-            <!-- Official Record -->
-            <article class="related-record-card archive-official">
-
-                <p class="related-record-category">
-                    Ashford County Police Department
-                </p>
-
-                <h3>Official Record</h3>
-
-                <p class="archive-record-status">
-                    Case Status: Closed
-                </p>
-
-                <p>
-                    Examine the official investigative
-                    findings, incident classification,
-                    and administrative disposition
-                    of Case Reference 846.
-                </p>
-
-                <a href="official-record.html"
-                    class="related-record-link">
-                    Access Official Record
-                    <span aria-hidden="true">&rarr;</span>
-                </a>
-
-            </article>
-
-            <!-- Unofficial Record -->
-            <article class="related-record-card archive-unofficial">
-
-                <p class="related-record-category">
-                    Independent Investigation
-                </p>
-
-                <h3>Unofficial Record</h3>
-
-                <p class="archive-record-status">
-                    Status: Unresolved
-                </p>
-
-                <p>
-                    Examine recovered documentation,
-                    disputed findings, and discrepancies
-                    not addressed within the official
-                    investigative record.
-                </p>
-
-                <a href="unofficial-record.html"
-                    class="related-record-link">
-                    Access Unofficial Record
-                    <span aria-hidden="true">&rarr;</span>
-                </a>
-
-            </article>
-
-        </div>
-
-    </div>
-</section>
-
-      <!--End of Section 4-->
-      <!-- Family Archive Section -->
-
-      <section id="residents" class="characters archive-residents">
-        <div class="characters-header">
-          <p class="section-tag">Family Archive</p>
-          <h2>Recovered Records</h2>
-          <p>The house remembers them all, but never in order.</p>
-          <a href="characters.html" class="btn secondary-btn mansion-page-btn"
-            >Open Character Files</a
-          >
-        </div>
-
-        <div class="character-grid dossier-grid">
-          <article class="character-card dossier-card">
-            <img src="images/felix-placeholder.png" alt="Felix Carter" />
-            <p class="file-status"><span>File Status</span> Active</p>
-            <h3>Felix Carter</h3>
-            <p class="record-field">
-              <span>Last Known Role</span> Property Evaluator
-            </p>
-            <p class="record-notes">
-              <span>Notes</span> Assigned to Blackthorn Estate following three
-              prior refusals. Initial reports indicate increasing psychological
-              distress during assessment.
-            </p>
-            <p class="evidence-note">
-              Evidence note: Current location unconfirmed.
-            </p>
-          </article>
-
-          <article class="character-card dossier-card">
-            <img src="images/elior-placeholder.png" alt="Elior" />
-            <p class="file-status"><span>File Status</span> Incomplete</p>
-            <h3>Elior Blackthorn</h3>
-            <p class="record-field">
-              <span>Classification</span> Child Resident
-            </p>
-            <p class="record-notes">
-              <span>Notes</span> Personal belongings continue appearing in
-              locations where they were not previously documented.
-            </p>
-            <p class="evidence-note">
-              Evidence note: Several recovered drawings contain details absent
-              from the official property record.
-            </p>
-          </article>
-
-          <article class="character-card dossier-card">
-            <img src="images/marcus-placeholder.png" alt="Marcus" />
-            <p class="file-status"><span>File Status</span> Archived</p>
-            <h3>Marcus Blackthorn</h3>
-            <p class="record-field">
-              <span>Classification</span> Former Occupant
-            </p>
-            <p class="record-notes">
-              <span>Notes</span> Recovered workstation records indicate activity
-              occurring after the property was officially listed as vacant.
-            </p>
-            <p class="evidence-note">
-              Evidence note: The final user session has no recorded login.
-            </p>
-          </article>
-
-          <article class="character-card dossier-card">
-            <img src="images/julia-placeholder.png" alt="Julia" />
-            <p class="file-status"><span>File Status</span> Archived</p>
-            <h3>Julia Blackthorn</h3>
-            <p class="record-field">
-              <span>Classification</span> Former Occupant
-            </p>
-            <div
-              class="known-associations"
-              aria-label="Known associations: two entries redacted, Marcus Blackthorn, Elior"
-            >
-              <span>Known Associations</span>
-              <b class="redacted">Entry redacted</b>
-              <b class="redacted short">Entry redacted</b>
-              <p>Marcus Blackthorn<br />Elior</p>
-            </div>
-            <p class="record-notes">
-              <span>Notes</span> Multiple witness statements remain sealed.
-            </p>
-            <p class="evidence-note">
-              Evidence note: Recovered material conflicts with the surviving
-              testimony.
-            </p>
-          </article>
-
-          <article class="character-card dossier-card">
-            <img src="images/blanche-placeholder.png" alt="Blanche" />
-            <p class="file-status"><span>File Status</span> Archived</p>
-            <h3>Blanche</h3>
-            <p class="record-field">
-              <span>Classification</span> Former Occupant
-            </p>
-            <p class="record-notes">
-              <span>Notes</span> Her name appears throughout sealed statements,
-              though the surrounding passages have been removed.
-            </p>
-            <p class="evidence-note">
-              Evidence note: One upstairs photograph carries a date that could
-              not be verified.
-            </p>
-          </article>
-
-          <article class="character-card dossier-card missing-file">
-            <div
-              class="static-record"
-              role="img"
-              aria-label="Corrupted archive image unavailable"
-            >
-              <span>File Missing</span>
-            </div>
-            <p class="file-status corrupted">
-              <span>File Status</span> Corrupted
-            </p>
-            <h3>[Record Corrupted]</h3>
-            <p class="record-field"><span>Classification</span> Unknown</p>
-            <p class="record-notes">
-              <span>Notes</span> This archive entry has been damaged. Recovery
-              attempt failed.
-            </p>
-            <p class="evidence-note">Evidence unavailable.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="rooms" class="section room-index-section">
+      <section
+        aria-labelledby="incident-title"
+        class="section archive-band home-records"
+        id="incident"
+      >
         <div class="container">
-          <div class="section-heading-row">
-            <div>
-              <h2 class="section-tag">Property Survey Registry</h2>
+          <p class="section-tag">Ashford County / Case 846</p>
+          <h2 id="incident-title">One Incident. Two Perspectives.</h2>
+          <p class="home-intro">
+            The investigation has concluded. Questions surrounding its findings
+            remain.
+          </p>
+          <div class="home-record-grid">
+            <article class="home-panel">
+              <p class="section-tag">Official Documentation</p>
+              <h3>Official Record</h3>
+              <p class="home-record-status">Case 846 · Closed</p>
               <p>
-                Multiple areas of the estate have been cataloged during ongoing
-                review.
+                Review the documented findings and final determination of the
+                Ashford County Police Department.
               </p>
-              <p>
-                Several rooms contain details that do not appear in official
-                records.
-              </p>
-            </div>
-            <a href="mansion.html" class="btn secondary-btn"
-              >Enter the Mansion</a
-            >
-          </div>
-          <div class="room-grid">
-            <article>
-              <span>Living Room</span>
-              <p class="room-status">Status: Restricted</p>
-              <p>
-                Final gathering location. Numerous inconsistencies remain
-                between witness statements and physical evidence.
-              </p>
+              <a class="btn primary-btn" href="official-record.html"
+                >Access Official Record</a
+              >
             </article>
-            <article>
-              <span>Marcus's Office</span>
-              <p class="room-status">Status: Classification Disputed</p>
+            <article class="home-panel disputed" id="unofficial-record">
+              <p class="section-tag">Independent Documentation</p>
+              <h3>Unofficial Record</h3>
+              <p class="home-record-status">Supplemental · Incomplete</p>
               <p>
-                Recovered electronics contain activity logs beyond the
-                documented occupancy period.
+                Explore independent inquiries, conflicting accounts, and
+                questions left unanswered by the official investigation.
               </p>
-            </article>
-            <article>
-              <span>Elior's Playroom</span>
-              <p class="room-status">Status: Active Review</p>
-              <p>
-                Objects within the room appear repeatedly throughout unrelated
-                case materials.
-              </p>
-            </article>
-            <article>
-              <span>Blanche's Room</span>
-              <p class="room-status">Status: Archived</p>
-              <p>
-                Personal effects remain undisturbed despite multiple documented
-                entries.
-              </p>
-            </article>
-            <article>
-              <span>Kitchen</span>
-              <p class="room-status">Status: Archived</p>
-              <p>
-                Julia's anger lingers in glass, stains, and overheard arguments.
-              </p>
-            </article>
-            <article>
-              <span>Hallways</span>
-              <p class="room-status">Status: Archived</p>
-              <p>
-                The connective tissue of the mansion. Longer when Felix looks
-                away.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="objects" class="section objects-section">
-        <div class="container object-layout">
-          <div>
-            <h2>Fragment Registry</h2>
-            <p class="section-intro">
-              Multiple records reference seven recurring objects associated with
-              the Blackthorn Estate investigation.
-            </p>
-            <p class="section-intro">
-              Their identities have been intentionally withheld from the public
-              archive.
-            </p>
-            <p class="section-intro">Recovery status remains incomplete.</p>
-          </div>
-          <div class="object-list">
-            <span>Archived Entry 1 = SEALED</span>
-            <span>Archived Entry 2 = SEALED</span>
-            <span>Archived Entry 3 = SEALED</span>
-            <span>Archived Entry 4 = SEALED</span>
-            <span>Archived Entry 5 = SEALED</span>
-            <span>Archived Entry 6 = SEALED</span>
-            <div class="fragment-entry corrupted">
-              <span>Archived Entry 7 = CORRUPTED</span>
-              <small>[FILE DATA UNRECOVERABLE]</small>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="devlog" class="section alt-section devlog-preview-section">
-        <div class="container">
-          <p class="section-tag">Development Log</p>
-          <h2>Building the game and the archive together.</h2>
-          <div class="card-grid devlog-grid">
-            <article class="card">
-              <h3>Website Layout Pass</h3>
-              <p>
-                Reshaping the homepage into a blend of game pitch, case file,
-                and in-universe record system.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Environmental Horror</h3>
-              <p>
-                Letting rooms, objects, and silence carry the story instead of
-                relying on heavy exposition.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Seven Key Items</h3>
-              <p>
-                Designing progression around emotional artifacts connected to
-                memory echoes.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Elior's Room</h3>
-              <p>
-                A childlike space that should feel innocent first, then
-                impossible.
-              </p>
-              <a href="devlog.html" class="text-link">Read the Dev Log</a>
-            </article>
-            <article class="card">
-              <h3>Developer Record</h3>
-              <p>
-                A portfolio record of the tools, skills, and design decisions
-                behind the project.
-              </p>
-              <a href="developer-record.html" class="text-link"
-                >Open Developer Record</a
+              <a class="btn secondary-btn" href="unofficial-record.html"
+                >Access Unofficial Record</a
               >
             </article>
           </div>
+          <p class="home-closing">The record is not the whole story.</p>
         </div>
       </section>
+      <!--Secton 4-->
 
-      <section id="contact" class="section contact-archive-section">
+      <!--End of Section 4-->
+      <!-- Family Archive Section -->
+      <!-- Associated Persons Archive -->
+      <section
+        aria-labelledby="persons-title"
+        class="section persons-archive"
+        id="residents"
+      >
+        <div class="container persons-layout">
+          <div class="persons-copy">
+            <p class="section-tag">Fragments of Elior / Characters</p>
+            <h2 id="persons-title">The Lives Behind the Records.</h2>
+            <p class="persons-lede">
+              The house remembers them all, but never in order.
+            </p>
+            <p>
+              Discover the individuals whose lives intertwine with Blackthorn
+              Manor.
+            </p>
+            <p>
+              Explore their backgrounds, personalities, and relationships
+              through a dedicated collection of character profiles.
+            </p>
+            <a class="btn primary-btn" href="characters.html">
+              Access Character Archive
+            </a>
+          </div>
+          <article class="persons-file">
+            <div class="persons-file-tab">Character Collection</div>
+            <div aria-hidden="true" class="persons-illustration">
+              <div class="persons-folder">
+                <div class="persons-paper"></div>
+                <div class="persons-folder-front">
+                  <div class="persons-folder-label">
+                    <small>Fragments of Elior</small
+                    ><strong>Character Archive</strong
+                    ><small>Character Collection</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h3>Character Collection</h3>
+            <dl class="persons-metadata">
+              <div>
+                <dt>Collection</dt>
+                <dd>Character Profiles</dd>
+              </div>
+              <div>
+                <dt>Subjects</dt>
+                <dd>Blackthorn Household &amp; Protagonist</dd>
+              </div>
+              <div>
+                <dt>Access</dt>
+                <dd>Public</dd>
+              </div>
+              <div>
+                <dt>Content</dt>
+                <dd>Spoiler-Free</dd>
+              </div>
+            </dl>
+            <p class="persons-notice">Explore the lives behind the story</p>
+          </article>
+        </div>
+      </section>
+      <!-- End Associated Persons Archive -->
+      <section
+        aria-labelledby="rooms-title"
+        class="section room-index-section"
+        id="rooms"
+      >
+        <div class="container">
+          <p class="section-tag">Environment / Blackthorn Manor</p>
+          <h2 id="rooms-title">Beyond the Front Door.</h2>
+          <div class="home-manor">
+            <figure>
+              <img
+                alt="Blackthorn Manor exterior"
+                loading="lazy"
+                src="images/mansion-placeholder.png"
+              />
+              <figcaption>Blackthorn Manor — preview imagery</figcaption>
+            </figure>
+            <div>
+              <p>
+                Beyond its secluded exterior lies a home shaped by the lives of
+                its former occupants. Every room serves a purpose. Every space
+                carries a history.
+              </p>
+              <div class="home-manor-features">
+                <span>Explore the Interior</span><span>Discover the Layout</span
+                ><span>Observe the Details</span>
+              </div>
+              <a class="btn primary-btn" href="mansion.html"
+                >Explore Blackthorn Manor</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        aria-labelledby="objects-title"
+        class="section objects-section"
+        id="objects"
+      >
+        <div class="container">
+          <p class="section-tag">Fragment Registry</p>
+          <h2 id="objects-title">Seven Fragments. One History.</h2>
+          <p class="home-intro">
+            Scattered pieces of a history waiting to be understood. Their
+            significance remains undisclosed.
+          </p>
+          <div class="home-fragment-grid">
+            <article class="home-fragment">
+              <span>Fragment</span><strong>01</strong><span>Sealed</span>
+              <span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+            <article class="home-fragment">
+              <span>Fragment</span><strong>02</strong><span>Sealed</span>
+              <span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+            <article class="home-fragment">
+              <span>Fragment</span><strong>03</strong><span>Sealed</span>
+              <span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+            <article class="home-fragment">
+              <span>Fragment</span><strong>04</strong><span>Sealed</span>
+              <span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+            <article class="home-fragment">
+              <span>Fragment</span><strong>05</strong><span>Sealed</span>
+              <span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+            <article class="home-fragment">
+              <span>Fragment</span><strong>06</strong><span>Sealed</span>
+              <span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+            <article class="home-fragment disputed">
+              <span>Fragment</span><strong>07</strong><span>Corrupted</span><span class="fragment-development-status">
+    Work in Progress
+</span>
+            </article>
+          </div>
+          <p class="home-closing">
+            Some things must be discovered, not explained.
+          </p>
+        </div>
+      </section>
+      <section
+        aria-labelledby="devlog-title"
+        class="section alt-section devlog-preview-section"
+        id="devlog"
+      >
+        <div class="container">
+          <p class="section-tag">Behind the Development</p>
+          <h2 id="devlog-title">Bringing Blackthorn Manor to Life.</h2>
+          <p class="home-intro">
+            Follow the development of Fragments of Elior, from its narrative
+            foundations to the creation of its interactive world.
+          </p>
+          <div class="home-dev-grid">
+            <article class="home-panel">
+              <h3>Narrative Development</h3>
+              <p>
+                Building the story, characters, and history of Blackthorn Manor.
+              </p>
+            </article>
+            <article class="home-panel">
+              <h3>Environment Development</h3>
+              <p>Constructing the manor and its detailed interior spaces.</p>
+            </article>
+            <article class="home-panel">
+              <h3>Technical Development</h3>
+              <p>
+                Developing gameplay systems, interactions, and the companion
+                website.
+              </p>
+            </article>
+          </div>
+          <div class="record-navigation">
+            <a class="btn primary-btn" href="devlog.html"
+              >View Development Log</a
+            ><a class="btn secondary-btn" href="developer-record.html"
+              >Developer Record</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section contact-archive-section" id="contact">
         <div class="container contact-section">
           <p class="section-tag">846 Productions</p>
-          <h2>Follow the project</h2>
+          <h2>Connect with the Project.</h2>
           <p>
-            Fragments of Elior is an original psychological horror game concept
-            and web development project.
+            Fragments of Elior is an independent psychological horror game
+            currently in development.
           </p>
           <div class="contact-links">
-            <a href="mailto:846production@gmail.com" class="contact-btn"
+            <a class="contact-btn" href="mailto:846production@gmail.com"
               >Email</a
             >
+           
             <a
-              href="https://www.facebook.com/846Industries"
-              target="_blank"
-              rel="noopener noreferrer"
               class="contact-btn"
-              >Facebook</a
-            >
-            <a
               href="https://github.com/Riotspartan"
-              target="_blank"
               rel="noopener noreferrer"
-              class="contact-btn"
+              target="_blank"
               >GitHub</a
             >
             <a
-              href="https://www.gofundme.com/f/fragments-of-elior"
-              target="_blank"
-              rel="noopener noreferrer"
               class="contact-btn"
+              href="https://www.gofundme.com/f/fragments-of-elior"
+              rel="noopener noreferrer"
+              target="_blank"
               >GoFundMe</a
             >
           </div>
         </div>
       </section>
     </main>
+    <!-- Universal Website Footer -->
 
-    <footer class="footer">
-      <div class="container">
-        <p>
-          Fragments of Elior | Original horror game concept and web development
-          project by 846
-        </p>
-      </div>
-    </footer>
+
+    <div id="site-footer"></div>
 
     <script src="script.js"></script>
+    <script src="footer.js"></script>
+
+</body>
+</html>
   </body>
 </html>

@@ -4,92 +4,177 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Developer Record | Fragments of Elior</title>
+  <meta name="description" content="Meet 846 / Riot, the independent developer behind Fragments of Elior and 846 Productions.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Montserrat:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="developer-record.css">
 </head>
-
-<body class="developer-record-page">
-  <header>
-    <nav class="navbar" aria-label="Main navigation">
-      <a class="logo" href="index.html#hero" aria-label="Fragments of Elior home">
-        <img src="images/logo.png" alt="Fragments of Elior logo">
+<body class="archive-home developer-record-page">
+<header>
+<nav aria-label="Main navigation" class="navbar">
+<div class="brand-lockup">
+<a aria-label="Fragments of Elior home" class="logo" href="index.html#hero">
+<img alt="Fragments of Elior logo" src="images/logo.png"/>
+</a>
+<p class="status-tag" role="status">
+<span aria-hidden="true" class="status-light">
+</span>
+<span class="status-full">
+       Work in progress
+      </span>
+<span class="status-short">
+       WIP
+      </span>
+</p>
+</div>
+<ul class="nav-links">
+<li>
+<a href="index.html#story">
+       Story
       </a>
-
-      <ul class="nav-links">
-        <li><a href="index.html#property">Property</a></li>
-        <li><a href="index.html#incident">Incident</a></li>
-        <li><a href="index.html#residents">Residents</a></li>
-        <li><a href="mansion.html">Mansion</a></li>
-        <li><a href="devlog.html">Dev Log</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
-
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-    </nav>
-  </header>
-
-  <main>
-    <section class="section developer-record-section developer-record-hero">
-      <div class="container developer-record-layout">
-        <div class="developer-record-copy">
-          <p class="section-tag">Developer Record</p>
-          <h1>Building the archive as the game takes shape.</h1>
-          <p>Fragments of Elior is an original psychological horror game concept and portfolio website created as a hands-on software engineering learning project.</p>
-          <p>The site documents the world, the design process, and the practical skills being developed while turning the mansion, its characters, and its mysteries into a working digital experience.</p>
-          <a href="index.html#devlog" class="btn primary-btn developer-record-btn">View Development Log</a>
-        </div>
-
-        <div class="developer-record-grid" aria-label="Developer project details">
-          <article>
-            <span>Role</span>
-            <p>Creator, student developer, writer, and designer.</p>
-          </article>
-          <article>
-            <span>Built To Practice</span>
-            <p>HTML, CSS, JavaScript, responsive design, accessibility basics, Git/GitHub, UI layout, and project documentation.</p>
-          </article>
-          <article>
-            <span>Current Build</span>
-            <p>Portfolio site, story archive, character dossiers, room index, recovered objects, and development log.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt-section developer-process-section">
-      <div class="container">
-        <p class="section-tag">Project Method</p>
-        <h2>Learning by building a world.</h2>
-        <div class="card-grid developer-process-grid">
-          <article class="card">
-            <h3>Front-End Structure</h3>
-            <p>Building reusable page sections, navigation, responsive layouts, and readable content flow with HTML and CSS.</p>
-          </article>
-          <article class="card">
-            <h3>Interface Design</h3>
-            <p>Designing an archive-style experience that supports both portfolio clarity and the game's psychological horror tone.</p>
-          </article>
-          <article class="card">
-            <h3>Project Documentation</h3>
-            <p>Organizing characters, rooms, symbols, objects, and design decisions so the game concept can grow consistently.</p>
-          </article>
-          <article class="card">
-            <h3>Version Control</h3>
-            <p>Using Git and GitHub as part of the development workflow while learning how to preserve and review project changes.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>Fragments of Elior | Developer record and software engineering portfolio project by 846</p>
+</li>
+<li>
+<a href="index.html#property">
+       Property
+      </a>
+</li>
+<li>
+<a href="index.html#incident">
+       Incident
+      </a>
+</li>
+<li>
+<a href="characters.html">
+       Characters
+      </a>
+</li>
+<li>
+<a href="mansion.html#rooms">
+       Rooms
+      </a>
+</li>
+<li>
+<a href="index.html#objects">
+       Objects
+      </a>
+</li>
+<li>
+<a aria-current="page" href="devlog.html">
+       Dev Log
+      </a>
+</li>
+<li>
+<a aria-current="page" href="developer-record.html">
+       Developer
+      </a>
+</li>
+<li>
+<a href="index.html#contact">
+       Contact
+      </a>
+</li>
+</ul>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" type="button">
+     ☰
+    </button>
+</nav>
+</header>
+<main id="top" class="dr-main">
+  <section class="dr-hero" aria-labelledby="dr-title">
+    <div class="dr-brand" aria-label="846 Productions">
+      <span class="dr-brand-number">846</span>
+      <span class="dr-brand-name">Productions</span>
+      <span class="dr-brand-caption">Independent Game Development</span>
     </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <div class="dr-hero-copy">
+      <p class="section-tag">Fragments of Elior / Developer Record</p>
+      <h1 id="dr-title">The Developer Behind the World.</h1>
+      <p class="dr-lede">One developer. One vision. A world taking shape.</p>
+      <p>Fragments of Elior is an independent psychological horror project created and developed by 846, also known as Riot, under the 846 Productions identity.</p>
+      <p>The project brings together interactive storytelling, environmental design and software development to create an experience built around discovery, uncertainty and psychological tension.</p>
+    </div>
+    <dl class="dr-facts">
+      <div><dt>Developer alias</dt><dd>846 / Riot</dd></div>
+      <div><dt>Development identity</dt><dd>846 Productions</dd></div>
+      <div><dt>Development model</dt><dd>Independent / Solo</dd></div>
+      <div><dt>Project status</dt><dd>Active Development</dd></div>
+    </dl>
+    <div class="dr-actions"><a class="btn primary-btn" href="devlog.html">View Development Log</a><a class="btn secondary-btn" href="https://github.com/RiotSpartan" target="_blank" rel="noopener noreferrer">GitHub Profile</a></div>
+  </section>
+  <nav class="dr-nav" aria-label="Developer record sections">
+    <a href="#vision">Creative Vision</a><a href="#responsibilities">Responsibilities</a><a href="#philosophy">Philosophy</a><a href="#statement">Developer Statement</a>
+  </nav>
+  <section id="vision" class="dr-section" aria-labelledby="vision-title">
+    <p class="section-tag">The Creative Direction</p>
+    <h2 id="vision-title">Horror Beyond the Surface.</h2>
+    <p class="dr-intro">The vision behind Fragments of Elior is to create horror through atmosphere, emotional connection, environmental storytelling and the gradual discovery of an unsettling truth.</p>
+    <div class="dr-grid">
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">01</span><h3>Psychological Tension</h3><p>Creating uncertainty rather than relying solely on sudden scares.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">02</span><h3>Environmental Storytelling</h3><p>Allowing spaces and objects to communicate their own history.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">03</span><h3>Narrative Depth</h3><p>Developing believable characters with meaningful relationships.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">04</span><h3>Player Discovery</h3><p>Encouraging exploration, interpretation and independent conclusions.</p></article>
+    </div>
+  </section>
+  <section id="responsibilities" class="dr-section" aria-labelledby="responsibilities-title">
+    <p class="section-tag">Independent Development</p>
+    <h2 id="responsibilities-title">Building Every Layer.</h2>
+    <p class="dr-intro">Each part of the project contributes to a cohesive experience, from the world itself to the systems that bring it to life.</p>
+    <div class="dr-grid">
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">01</span><h3>Narrative Development</h3><p>Story structure, characters, relationships and worldbuilding.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">02</span><h3>Environment Design</h3><p>Architecture, interior spaces and environmental details.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">03</span><h3>Gameplay Development</h3><p>Interactive mechanics, exploration and player experience.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">04</span><h3>Software Development</h3><p>Underlying systems, functionality and project architecture.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">05</span><h3>Website Development</h3><p>Companion experience and public-facing project content.</p></article>
+      <article class="dr-card"><span class="dr-index" aria-hidden="true">06</span><h3>Project Direction</h3><p>Planning, documentation, quality and creative consistency.</p></article>
+    </div>
+  </section>
+  <section id="philosophy" class="dr-section" aria-labelledby="philosophy-title">
+    <p class="section-tag">The Development Process</p>
+    <h2 id="philosophy-title">Purpose Behind Every Detail.</h2>
+    <ol class="dr-principles">
+      <li><span aria-hidden="true">01</span><div><h3>Quality Over Speed</h3><p>Development progresses through deliberate decisions rather than arbitrary deadlines.</p></div></li>
+      <li><span aria-hidden="true">02</span><div><h3>Consistency Over Complexity</h3><p>Every feature should contribute meaningfully to the overall experience.</p></div></li>
+      <li><span aria-hidden="true">03</span><div><h3>Continuous Refinement</h3><p>Ideas and implementations evolve as the project takes shape.</p></div></li>
+      <li><span aria-hidden="true">04</span><div><h3>Respect for the Player</h3><p>The experience should reward curiosity without underestimating the player’s intelligence.</p></div></li>
+      <li><span aria-hidden="true">05</span><div><h3>Creative Independence</h3><p>Preserving the project’s identity and original creative direction.</p></div></li>
+    </ol>
+  </section>
+  <section id="statement" class="dr-section dr-statement" aria-labelledby="statement-title">
+    <p class="section-tag">A Note from the Developer</p>
+    <h2 id="statement-title">More Than a Game.</h2>
+    <blockquote>
+      <p class="note-emphasis">
+        Hello, and thank you for taking the time to explore Fragments of Elior.
+      </p>
+      <p>
+        I go by 846, though some may know me as Riot. I am an independent developer with a passion for technology, creativity, storytelling, and the pursuit of knowledge.
+      </p>
+      <p>
+        Fragments of Elior began as an idea that brought several of my personal interests together. I wanted to create something that not only tells a compelling 
+        story but also encourages the player to look beyond what is immediately presented to them. I have always enjoyed experiences that challenge me to think, 
+        explore possibilities, and discover things for myself, and I wanted to bring those qualities into a project of my own.
+      </p>
+      <p>
+        My goal is to create a psychological horror experience that is as intriguing as it is unsettling. I want players to become invested in the world, its 
+        characters, and the mysteries surrounding them, with the freedom to question what they discover along the way.
+      </p>
+      <p>
+        As an independent developer, this project is also an opportunity for me to challenge myself, expand my own knowledge, and bring an original idea to life. 
+        There is still much to accomplish, but I look forward to sharing the experience as it continues to take shape.
+      </p>
+      <p class="note-emphasis">
+        Thank you for your interest in Fragments of Elior and for being a part of its journey.
+      </p>
+    </blockquote>
+    <p class="dr-signature">— 846 / Riot <span>846 Productions</span></p>
+    <div class="dr-actions"><a class="btn primary-btn" href="devlog.html">Follow Development</a><a class="btn secondary-btn" href="mansion.html">Explore Blackthorn Manor</a></div>
+  </section>
+  <div class="dr-end"><a href="index.html#hero">Return to Home</a><a href="#top">Back to Top</a></div>
+</main>
+<div id="site-footer"></div>
+<script src="script.js"></script>
+<script src="footer.js"></script>
 </body>
 </html>

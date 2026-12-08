@@ -1,594 +1,527 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fragments of Elior: Fractured Records</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
+    <head>
+    <head>
+      <header>
+        <nav class="navbar" aria-label="Main navigation">
+          <div class="brand-lockup">
+            <a
+              class="logo"
+              href="../index.html#hero"
+              aria-label="Fragments of Elior home"
+            >
+              <img src="../images/logo.png" alt="Fragments of Elior logo" />
+            </a>
+            <p class="status-tag" role="status">
+              <span class="status-light" aria-hidden="true"></span>
+              <span class="status-full">Work in progress</span>
+              <span class="status-short">WIP</span>
+            </p>
+          </div>
 
-<body class="archive-home">
-  <header>
-    <nav class="navbar" aria-label="Main navigation">
-      <a class="logo" href="index.html#hero" aria-label="Fragments of Elior home">
-        <img src="images/logo.png" alt="Fragments of Elior logo">
-      </a>
+          <ul class="nav-links">
+            <li><a href="../#story">Story</a></li>
+            <li><a href="../#property">Property</a></li>
+            <li><a href="../#incident">Incident</a></li>
+            <li><a href="../characters.html">Characters</a></li>
+            <li><a href="../#rooms">Rooms</a></li>
+            <li><a href="../#objects">Objects</a></li>
+            <li><a href="../#devlog">Dev Log</a></li>
+            <li><a href="../developer-record.html">Developer</a></li>
+            <li><a href="../#contact">Contact</a></li>
+          </ul>
 
-      <ul class="nav-links">
-        <li><a href="index.html#property">Property</a></li>
-        <li><a href="index.html#incident">Incident</a></li>
-        <li><a href="#character-files" aria-current="page">Residents</a></li>
-        <li><a href="mansion.html#rooms">Rooms</a></li>
-        <li><a href="index.html#objects">Objects</a></li>
-        <li><a href="devlog.html">Dev Log</a></li>
-        <li><a href="developer-record.html">Developer</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            &#9776;
+          </button>
+        </nav>
+         <meta charset="UTF-8">
 
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-    </nav>
-  </header>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-  <main id="top">
-    <section id="character-files" class="characters archive-residents dossier-page">
-      <div class="dossier-cover">
-        <div class="dossier-cover-copy">
-          <p class="section-tag">Blackthorn Estate Archive / Case 846</p>
-          <h1>Fragments of Elior: Fractured Records</h1>
-          <p class="dossier-lede">The house remembers them all, but never in order.</p>
-        </div>
-        <dl class="archive-summary">
-          <div><dt>Collection</dt><dd>Family and Associated Persons</dd></div>
-          <div><dt>Records Recovered</dt><dd>Six</dd></div>
-          <div><dt>Review Status</dt><dd>Active / Incomplete</dd></div>
-          <div><dt>Access</dt><dd>Restricted</dd></div>
-        </dl>
-        <a href="index.html#residents" class="btn primary-btn">Return to Main Page</a>
-      </div>
+    <meta name="description"
+          content="Explore the characters of Fragments of Elior and discover the lives connected to Blackthorn Manor.">
 
-      <nav class="character-file-index" aria-labelledby="file-index-title">
-        <p class="file-index-label">Archive Drawer 846-C</p>
-        <h2 id="file-index-title">Character File Index</h2>
-        <div class="file-index-links">
-          <a href="#felix-file"><span>846-C-01</span>Felix Carter</a>
-          <a href="#elior-file"><span>846-C-02</span>Elior</a>
-          <a href="#marcus-file"><span>846-C-03</span>Marcus</a>
-          <a href="#julia-file"><span>846-C-04</span>Julia Carter</a>
-          <a href="#blanche-file"><span>846-C-05</span>Blanche</a>
-          <a href="#corrupted-file" class="corrupted-link"><span>846-C-??</span>Record Corrupted</a>
-        </div>
-      </nav>
+    <title>Character Archive | Fragments of Elior</title>
 
-      <div class="character-record-grid">
-<article id="felix-file" class="character-dossier felix-dossier">
-  <span class="folder-tab">File 846-C-01</span>
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-  <div class="dossier-sheet">
-    <!-- Subject photograph -->
-    <aside class="dossier-sidebar">
-      <figure class="dossier-photo">
-        <img
-          src="images/felix-placeholder.png"
-          alt="File photograph of Felix Carter"
-        >
-        <figcaption>
-          SUBJECT PHOTOGRAPH<br>
-          SOURCE: PERSONAL RECORD
-        </figcaption>
-      </figure>
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
 
-      <div class="classification-block">
-        <span>Case Classification</span>
-        <strong>Missing Person</strong>
-      </div>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
 
-      <div class="status-stamp missing" aria-label="Subject status: missing">
-        Missing
-      </div>
-    </aside>
+    <link rel="stylesheet" href="style.css">
 
-    <!-- Main dossier information -->
-<section
-  class="dossier-section"
-  aria-labelledby="felix-subject-heading"
->
-  <h3 id="felix-subject-heading">01 — Subject Information</h3>
+    <link rel="stylesheet" href="characters.css">
 
-  <div class="personnel-record">
-    <!-- Record header -->
-    <header class="personnel-record-header">
-      <div>
-        <span>Missing Persons Division</span>
-        <strong>Blackthorn County Police Department</strong>
-      </div>
-
-      <dl class="record-control">
-        <div>
-          <dt>Record No.</dt>
-          <dd>846-C-01</dd>
-        </div>
-
-        <div>
-          <dt>Classification</dt>
-          <dd>Missing Person</dd>
-        </div>
-      </dl>
     </header>
 
-    <!-- Subject profile -->
-    <dl class="personnel-fields">
-      <div class="field-wide">
-        <dt><span>01</span> Full Legal Name</dt>
-        <dd>Felix Carter</dd>
-      </div>
+</head>
+      
+    
 
-      <div>
-        <dt><span>02</span> Age</dt>
-        <dd>22</dd>
-      </div>
 
-      <div>
-        <dt><span>03</span> Subject Type</dt>
-        <dd>Civilian</dd>
-      </div>
+   
 
-      <div>
-        <dt><span>04</span> Primary Occupation</dt>
-        <dd>College Student</dd>
-      </div>
+<body class="archive-home">
 
-      <div>
-        <dt><span>05</span> Employment Type</dt>
-        <dd>Temporary Contract Labor</dd>
-      </div>
+    <!-- Main Website Navigation -->
 
-      <div class="field-wide">
-        <dt><span>06</span> Connection to Property</dt>
-        <dd>Nephew of Listing Agent</dd>
-      </div>
+    
 
-      <div class="field-wide">
-        <dt><span>07</span> Purpose on Property</dt>
-        <dd>Cleanup and Open-House Preparation</dd>
-      </div>
+    <!-- End Main Website Navigation -->
 
-      <div class="field-wide">
-        <dt><span>08</span> Last Confirmed Location</dt>
-        <dd>Blackthorn Manor</dd>
-      </div>
-    </dl>
 
-    <!-- Investigative narrative -->
-    <section
-      class="personnel-summary"
-      aria-labelledby="felix-summary-heading"
-    >
-      <header class="personnel-summary-header">
-        <span>Reporting Section</span>
-        <h4 id="felix-summary-heading">Investigative Summary</h4>
-      </header>
+    <!-- Main Character Archive -->
 
-      <div class="personnel-summary-body">
-        <p>
-          Felix Carter, age 22, is a college student who occasionally accepted
-          temporary work from his uncle, a local real estate agent, to
-          supplement his income while attending school. According to statements
-          obtained from family members, Carter was considered practical,
-          observant, and dependable. No known history of unexplained absences
-          or voluntary disappearance was reported.
-        </p>
+    <main id="top">
 
-        <p>
-          On the morning of his disappearance, Carter agreed to travel to
-          Blackthorn Manor on behalf of his uncle. The property was being
-          prepared for a future open house and required general cleaning before
-          it could be photographed or shown to prospective buyers.
-        </p>
+        <section id="character-files"
+                 class="characters archive-residents dossier-page"
+                 aria-labelledby="archive-title">
 
-        <p>
-          Carter was instructed to remove debris, document visible property
-          damage, and prepare accessible rooms for further inspection. The work
-          was expected to be completed within the same day. No known connection
-          between Carter and Blackthorn Manor existed before this assignment.
-        </p>
 
-        <p>
-          Carter contacted his uncle at approximately 8:46 AM to confirm the
-          assignment and report that he was traveling to the property. His
-          expected arrival time was approximately 9:00 AM. This call remains
-          the last confirmed two-way communication involving Carter.
-        </p>
+            <!-- Character Archive Introduction -->
 
-        <p>
-          Subsequent messages sent to Carter received no confirmed response.
-          Carter did not return home following the assignment. No verified
-          evidence has established that he departed Blackthorn Manor.
-        </p>
-      </div>
+            <div class="dossier-cover character-cover">
 
-      <div class="investigative-determination">
-        <span>Investigative Determination</span>
-        <p>
-          Subject entered the property for legitimate employment purposes.
-          Current location remains unknown.
-        </p>
-      </div>
-    </section>
+                <div class="dossier-cover-copy">
 
-    <!-- Final status -->
-    <footer class="personnel-status">
-      <span>Current Subject Status</span>
-      <strong>Missing</strong>
-      <small>
-        Case remains open pending confirmation of the subject’s location.
-      </small>
-    </footer>
-  </div>
-</section>
+                    <p class="section-tag">
+                        Fragments of Elior / Character Collection
+                    </p>
 
-      <!-- Background -->
-      <section
-        class="dossier-section"
-        aria-labelledby="felix-background-heading"
-      >
-        <h3 id="felix-background-heading">02 — Subject Background</h3>
-          <p>
-            In the weeks preceding his disappearance, Carter was preparing for
-              end-of-term examinations while completing temporary work for his 
-              uncle to help cover tuition, books, and other expenses anticipated 
-              for the following semester.
-          </p>
-          <p>
-            On the morning of the incident, Carter agreed to clean and prepare 
-              Blackthorn Manor for an upcoming open house. The assignment was expected
-              to require only several hours. Carter contacted his uncle at approximately
-              8:46 AM to confirm that he was traveling to the property and was expected
-              to arrive shortly before 9:00 AM.
-          </p>
-          <p>
-            Carter was scheduled to attend a previously arranged family dinner later that evening.
-              Family members stated that he intended to join them after completing the assignment.
-              When Carter failed to arrive or make contact, repeated attempts were made to reach him.
-          </p>
-          <p>
-            During the day, Carter’s uncle sent several messages requesting updates regarding the 
-              condition of the residence. The messages received no confirmed response. Initial concern
-              increased after Carter failed to report completion of the assignment and did not arrive
-              for the scheduled family dinner.
-          </p>
-          <p>
-            Repeated attempts by family members to contact Carter were unsuccessful. His continued 
-              silence was described as inconsistent with his established behavior, particularly when 
-              he knew that others were expecting him.
-          </p>
-          <p>
-            Carter’s vehicle was subsequently located outside Blackthorn Manor. Personal belongings 
-              identified as his were recovered from within the residence. A missing-person report was 
-              filed after Carter could not be located at the property or contacted by family.
-          </p>
-          <p>
-            No verified evidence has established that Carter departed Blackthorn Manor.
-          </p>
+                    <h1 id="archive-title">
+                        Character Archive
+                    </h1>
 
-      </section>
+                    <p class="dossier-lede">
+                        The house remembers them all,
+                        but never in order.
+                    </p>
 
-      <!-- Assignment -->
-      <section
-        class="dossier-section"
-        aria-labelledby="felix-assignment-heading"
-      >
-        <h3 id="felix-assignment-heading">03 — Property Assignment</h3>
+                    <div class="archive-introduction">
 
-        <dl class="official-data-grid">
-          <div>
-            <dt>Property</dt>
-            <dd>Blackthorn Manor</dd>
-          </div>
+                        <p>
+                            Every individual has a story,
+                            shaped by their experiences,
+                            relationships, and the choices
+                            they make.
+                        </p>
 
-          <div>
-            <dt>Property Status</dt>
-            <dd>Vacant</dd>
-          </div>
+                        <p>
+                            Explore the lives of those whose
+                            stories intertwine with Blackthorn
+                            Manor, from the people who once
+                            called it home to those drawn
+                            into its enduring mystery.
+                        </p>
 
-          <div>
-            <dt>Contracting Party</dt>
-            <dd>Listing Agent / Family Relation</dd>
-          </div>
+                    </div>
 
-          <div>
-            <dt>Expected Occupants</dt>
-            <dd>0</dd>
-          </div>
+                </div>
 
-          <div>
-            <dt>Assigned Task</dt>
-            <dd>Cleanup and open-house preparation</dd>
-          </div>
+                <nav class="archive-cover-navigation"
+                     aria-label="Character archive navigation">
 
-          <div>
-            <dt>Expected Completion</dt>
-            <dd>Same evening</dd>
-          </div>
-        </dl>
+                    <a href="#protagonist"
+                       class="btn primary-btn">
 
-        <p>
-          Carter was instructed to remove debris, separate potentially
-          valuable belongings from discarded material, document significant
-          property damage, and prepare accessible rooms for an upcoming open
-          house.
-        </p>
+                        Explore Characters
 
-        <p>
-          No additional personnel were scheduled to enter the residence.
-        </p>
-      </section>
+                    </a>
 
-      <!-- Timeline -->
-      <section
-        class="dossier-section"
-        aria-labelledby="felix-timeline-heading"
-      >
-        <h3 id="felix-timeline-heading">04 — Last Confirmed Activity</h3>
+                    <a href="index.html#residents"
+                       class="btn secondary-btn">
 
-        <ol class="activity-log">
-          <li>
-            <time datetime="20:41">20:41</time>
-            <p>Last confirmed communication with the listing agent.</p>
-          </li>
+                        Return to Main Archive
 
-          <li>
-            <time datetime="20:46">20:46</time>
-            <p>Carter arrived at Blackthorn Manor.</p>
-          </li>
+                    </a>
 
-          <li>
-            <time datetime="20:48">20:48</time>
-            <p>Vehicle parked near the primary entrance.</p>
-          </li>
+                </nav>
 
-          <li>
-            <time datetime="20:52">20:52</time>
-            <p>Carter entered the residence.</p>
-          </li>
-
-          <li>
-            <time datetime="21:17">21:17</time>
-            <p>Final confirmed activity attributed to Carter.</p>
-          </li>
-        </ol>
-
-        <div class="unconfirmed-field">
-          <span>Recorded Departure</span>
-          <strong>No record found</strong>
-        </div>
-      </section>
-
-      <!-- Disappearance -->
-      <section
-        class="dossier-section"
-        aria-labelledby="felix-disappearance-heading"
-      >
-        <h3 id="felix-disappearance-heading">
-          05 — Disappearance Summary
-        </h3>
-
-        <p>
-          Carter failed to make contact following the scheduled cleanup and
-          did not return home. His vehicle was subsequently located outside
-          Blackthorn Manor.
-        </p>
-
-        <p>
-          Personal belongings identified as Carter’s were recovered from
-          inside the residence. Searches of the manor and surrounding grounds
-          failed to locate him.
-        </p>
-
-        <p>
-          No confirmed sighting of Carter has been documented following his
-          arrival at the property.
-        </p>
-      </section>
-
-      <!-- Recovered property -->
-      <section
-        class="dossier-section"
-        aria-labelledby="felix-property-heading"
-      >
-        <h3 id="felix-property-heading">06 — Recovered Property</h3>
-
-        <dl class="recovered-property-grid">
-      <div class="recovered-property-list">
-        <p>
-          <strong>Vehicle:</strong>
-          <span class="recovered-status">Recovered</span>
-        </p>
-
-        <p>
-          <strong>Mobile Phone:</strong>
-          <span class="recovered-status">Recovered</span>
-        </p>
-
-        <p>
-          <strong>Wallet:</strong>
-          <span class="recovered-status">Recovered</span>
-        </p>
-
-        <p>
-          <strong>Keys:</strong>
-          <span class="recovered-status">Recovered</span>
-        </p>
-
-        <p class="missing-subject">
-          <strong>Subject:</strong>
-          <span>Missing — Last known contact: 8:46 PM</span>
-        </p>
-      </div>
-        </dl>
-      </section>
-
-      <!-- Investigative findings -->
-      <section
-        class="dossier-section"
-        aria-labelledby="felix-findings-heading"
-      >
-        <h3 id="felix-findings-heading">07 — Investigative Findings</h3>
-
-        <ul class="findings-list">
-          <li>No evidence of forced entry was identified.</li>
-          <li>No confirmed signs of a physical struggle were discovered.</li>
-          <li>
-            No biological evidence sufficient to indicate serious injury was
-            recovered.
-          </li>
-          <li>
-            No known reason was established for Carter to abandon his vehicle,
-            telephone, identification, and personal belongings.
-          </li>
-          <li>
-            The possibility that Carter departed the property on foot remains
-            unconfirmed.
-          </li>
-        </ul>
-      </section>
-
-      <!-- Related records -->
-      <section
-        class="dossier-section associated-records"
-        aria-labelledby="felix-related-heading"
-      >
-        <h3 id="felix-related-heading">08 — Associated Records</h3>
-
-        <p>
-          Historical records concerning former occupants of Blackthorn Manor
-          were recovered during the investigation. Their relevance to
-          Carter’s disappearance has not been established.
-        </p>
-
-        <nav class="related-file-links" aria-label="Related character records">
-          <a href="#marcus-file">
-            <span>846-C-02</span>
-            Marcus
-          </a>
-
-          <a href="#julia-file">
-            <span>846-C-03</span>
-            Julia
-          </a>
-
-          <a href="#blanche-file">
-            <span>846-C-04</span>
-            Blanche
-          </a>
-
-          <a href="#elior-file">
-            <span>846-C-05</span>
-            Elior
-          </a>
-        </nav>
-      </section>
-
-      <!-- Final case status -->
-      <footer class="case-disposition">
-        <div>
-          <span>Current Disposition</span>
-          <strong>Case Open</strong>
-        </div>
-
-        <div>
-          <span>Subject Status</span>
-          <strong class="missing-text">Missing</strong>
-        </div>
-
-        <div>
-          <span>Exit Confirmation</span>
-          <strong>None</strong>
-        </div>
-
-        <p>Felix Carter has not been located.</p>
-      </footer>
-    </div>
-  </div>
-</article>
-
-        <article id="elior-file" class="character-dossier">
-          <span class="folder-tab">File 846-C-02</span>
-          <div class="dossier-sheet">
-            <div class="dossier-photo"><img src="images/elior-placeholder.png" alt="Elior"><small>Character file photograph</small></div>
-            <div class="dossier-details">
-              <div class="dossier-heading"><div><p>Resident Record</p><h2>Elior</h2></div><strong class="status-stamp incomplete">Incomplete</strong></div>
-              <p class="record-field"><span>Classification</span> Child Resident</p>
-              <p class="record-notes"><span>Investigation Notes</span> Personal belongings continue appearing in locations where they were not previously documented.</p>
-              <p class="evidence-note">Evidence note: Several recovered drawings contain details absent from the official property record.</p>
             </div>
-          </div>
-        </article>
 
-        <article id="marcus-file" class="character-dossier">
-          <span class="folder-tab">File 846-C-03</span>
-          <div class="dossier-sheet">
-            <div class="dossier-photo"><img src="images/marcus-placeholder.png" alt="Marcus"><small>Character file photograph</small></div>
-            <div class="dossier-details">
-              <div class="dossier-heading"><div><p>Former Occupant Record</p><h2>Marcus</h2></div><strong class="status-stamp">Archived</strong></div>
-              <p class="record-field"><span>Classification</span> Former Occupant</p>
-              <p class="record-notes"><span>Investigation Notes</span> Recovered workstation records indicate activity occurring after the property was officially listed as vacant.</p>
-              <p class="evidence-note">Evidence note: The final user session has no recorded login.</p>
-            </div>
-          </div>
-        </article>
+            <!-- End Character Archive Introduction -->
 
-        <article id="julia-file" class="character-dossier">
-          <span class="folder-tab">File 846-C-04</span>
-          <div class="dossier-sheet">
-            <div class="dossier-photo"><img src="images/julia-placeholder.png" alt="Julia"><small>Character file photograph</small></div>
-            <div class="dossier-details">
-              <div class="dossier-heading"><div><p>Former Occupant Record</p><h2>Julia Carter</h2></div><strong class="status-stamp">Archived</strong></div>
-              <p class="record-field"><span>Classification</span> Former Occupant</p>
-              <div class="known-associations" aria-label="Known associations: two entries redacted, Marcus Carter, Elior"><span>Known Associations</span><b class="redacted">Entry redacted</b><b class="redacted short">Entry redacted</b><p>Marcus Carter<br>Elior</p></div>
-              <p class="record-notes"><span>Investigation Notes</span> Multiple witness statements remain sealed.</p>
-              <p class="evidence-note">Evidence note: Recovered material conflicts with the surviving testimony.</p>
-            </div>
-          </div>
-        </article>
 
-        <article id="blanche-file" class="character-dossier">
-          <span class="folder-tab">File 846-C-05</span>
-          <div class="dossier-sheet">
-            <div class="dossier-photo"><img src="images/blanche-placeholder.png" alt="Blanche"><small>Character file photograph</small></div>
-            <div class="dossier-details">
-              <div class="dossier-heading"><div><p>Former Occupant Record</p><h2>Blanche</h2></div><strong class="status-stamp">Archived</strong></div>
-              <p class="record-field"><span>Classification</span> Former Occupant</p>
-              <p class="record-notes"><span>Investigation Notes</span> Her name appears throughout sealed statements, though the surrounding passages have been removed.</p>
-              <p class="evidence-note">Evidence note: One upstairs photograph carries a date that could not be verified.</p>
-            </div>
-          </div>
-        </article>
+            <!-- Featured Protagonist -->
 
-        <article id="corrupted-file" class="character-dossier corrupted-dossier">
-          <span class="folder-tab">File 846-C-??</span>
-          <div class="dossier-sheet">
-            <div class="dossier-photo"><div class="static-record" role="img" aria-label="Corrupted archive image unavailable"><span>File Missing</span></div><small>Image recovery failed</small></div>
-            <div class="dossier-details">
-              <div class="dossier-heading"><div><p>Uncatalogued Record</p><h2>[Record Corrupted]</h2></div><strong class="status-stamp corrupted">Corrupted</strong></div>
-              <p class="record-field"><span>Classification</span> Unknown</p>
-              <p class="record-notes"><span>Investigation Notes</span> This archive entry has been damaged. Recovery attempt failed.</p>
-              <p class="evidence-note">Evidence unavailable.</p>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
+            <section id="protagonist"
+                     class="protagonist-section"
+                     aria-labelledby="protagonist-title">
 
-  <footer class="footer">
-    <div class="container">
-      <p>Fragments of Elior | Family archive / Case 846</p>
-    </div>
-  </footer>
+                <div class="character-section-heading">
 
-  <script src="script.js"></script>
+                    <p class="section-tag">
+                        01 / The Protagonist
+                    </p>
+
+                    <h2 id="protagonist-title">
+                        An Unexpected Journey
+                    </h2>
+
+                </div>
+
+                <article class="protagonist-profile">
+
+                    <figure class="protagonist-portrait">
+
+                        <img src="images/felix-placeholder.png"
+                             alt="Portrait of Felix Carter">
+
+                    </figure>
+
+                    <div class="protagonist-copy">
+
+                        <p class="section-tag">
+                            The Protagonist
+                        </p>
+
+                        <h3>Felix Carter</h3>
+
+                        <p class="protagonist-subtitle">
+                            22 Years Old &middot; College Student
+                        </p>
+
+                        <div class="protagonist-description">
+
+                            <p>
+                                When Felix agrees to help his
+                                uncle prepare a secluded estate
+                                for an upcoming open house,
+                                he expects nothing more than
+                                a routine assignment.
+                            </p>
+
+                            <p>
+                                Unfamiliar with the estate
+                                and its history, Felix arrives
+                                at Blackthorn Manor unaware
+                                of the events that once
+                                unfolded within its walls.
+                            </p>
+
+                        </div>
+
+                        <a href="characters/felix.html"
+                           class="btn primary-btn">
+
+                            Explore Character Profile
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- End Featured Protagonist -->
+
+
+            <!-- Blackthorn Household -->
+
+            <section id="blackthorn-household"
+                     class="character-group"
+                     aria-labelledby="blackthorn-title">
+
+                <div class="character-section-heading">
+
+                    <p class="section-tag">
+                        02 / The Blackthorn Household
+                    </p>
+
+                    <h2 id="blackthorn-title">
+                        Those Who Called It Home
+                    </h2>
+
+                </div>
+
+                <div class="character-profile-grid">
+
+
+                    <!-- Marcus Blackthorn -->
+
+                    <a href="characters/marcus.html"
+                       class="character-profile-card">
+
+                        <div class="character-profile-content">
+
+                            <figure class="character-profile-portrait">
+
+                                <img src="images/marcus-placeholder.png"
+                                     alt="Portrait of Marcus Blackthorn"
+                                     loading="lazy">
+
+                            </figure>
+
+                            <div class="character-profile-info">
+
+                                <h3>Marcus Blackthorn</h3>
+
+                                <p class="character-profile-role">
+                                    Father &middot; Programmer
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="character-profile-footer">
+
+                            <span>Explore Character Profile</span>
+
+                            <span class="profile-arrow"
+                                  aria-hidden="true">
+
+                                &rarr;
+
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- End Marcus Blackthorn -->
+
+
+                    <!-- Julia Blackthorn -->
+
+                    <a href="characters/julia.html"
+                       class="character-profile-card">
+
+                        <div class="character-profile-content">
+
+                            <figure class="character-profile-portrait">
+
+                                <img src="images/julia-placeholder.png"
+                                     alt="Portrait of Julia Blackthorn"
+                                     loading="lazy">
+
+                            </figure>
+
+                            <div class="character-profile-info">
+
+                                <h3>Julia Blackthorn</h3>
+
+                                <p class="character-profile-role">
+                                    Mother &middot; Social Figure
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="character-profile-footer">
+
+                            <span>Explore Character Profile</span>
+
+                            <span class="profile-arrow"
+                                  aria-hidden="true">
+
+                                &rarr;
+
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- End Julia Blackthorn -->
+
+
+                    <!-- Elior Blackthorn -->
+
+                    <a href="characters/elior.html"
+                       class="character-profile-card">
+
+                        <div class="character-profile-content">
+
+                            <figure class="character-profile-portrait">
+
+                                <img src="images/elior-placeholder.png"
+                                     alt="Portrait of Elior Blackthorn"
+                                     loading="lazy">
+
+                            </figure>
+
+                            <div class="character-profile-info">
+
+                                <h3>Elior Blackthorn</h3>
+
+                                <p class="character-profile-role">
+                                    The Blackthorn Child
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="character-profile-footer">
+
+                            <span>Explore Character Profile</span>
+
+                            <span class="profile-arrow"
+                                  aria-hidden="true">
+
+                                &rarr;
+
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- End Elior Blackthorn -->
+
+
+                    <!-- Blanche Blackthorn -->
+
+                    <a href="characters/blanche.html"
+                       class="character-profile-card">
+
+                        <div class="character-profile-content">
+
+                            <figure class="character-profile-portrait">
+
+                                <img src="images/blanche-placeholder.png"
+                                     alt="Portrait of Blanche Blackthorn"
+                                     loading="lazy">
+
+                            </figure>
+
+                            <div class="character-profile-info">
+
+                                <h3>Blanche Blackthorn</h3>
+
+                                <p class="character-profile-role">
+                                    Family Matriarch
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="character-profile-footer">
+
+                            <span>Explore Character Profile</span>
+
+                            <span class="profile-arrow"
+                                  aria-hidden="true">
+
+                                &rarr;
+
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- End Blanche Blackthorn -->
+
+
+                    <!-- The Housekeeper -->
+
+                    <a href="characters/housekeeper.html"
+                       class="character-profile-card household-staff-card">
+
+                        <div class="character-profile-content">
+
+                            <figure class="character-profile-portrait">
+
+                                <img src="images/housekeeper-placeholder.png"
+                                     alt="Portrait of the housekeeper"
+                                     loading="lazy">
+
+                            </figure>
+
+                            <div class="character-profile-info">
+
+                                <h3>The Housekeeper</h3>
+
+                                <p class="character-profile-role">
+                                    Housekeeper &middot; Caregiver
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="character-profile-footer">
+
+                            <span>Explore Character Profile</span>
+
+                            <span class="profile-arrow"
+                                  aria-hidden="true">
+
+                                &rarr;
+
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <!-- End The Housekeeper -->
+
+
+                </div>
+
+            </section>
+
+            <!-- End Blackthorn Household -->
+
+
+            <!-- Bottom Archive Navigation -->
+
+            <nav class="profile-bottom-navigation"
+                 aria-label="Return navigation">
+
+                <a href="index.html#residents">
+                    &larr; Return to Main Archive
+                </a>
+
+                <a href="#top">
+                    Back to Top &uarr;
+                </a>
+
+            </nav>
+
+            <!-- End Bottom Archive Navigation -->
+
+
+        </section>
+
+    </main>
+
+    <!-- End Main Character Archive -->
+
+
+    <!-- Footer -->
+
+    <div id="site-footer"></div>
+
+<script src="footer.js"></script>
+
+    <!-- End Footer -->
+
+
+    <script src="script.js"></script>
+
 </body>
+
 </html>

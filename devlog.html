@@ -1,108 +1,720 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dev Log | Fragments of Elior</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <header>
-    <nav class="navbar" aria-label="Main navigation">
-      <a class="logo" href="index.html#hero" aria-label="Fragments of Elior home">
-        <img src="images/logo.png" alt="Fragments of Elior logo">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   Development Log | Fragments of Elior
+  </title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Montserrat:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="devlog.css" rel="stylesheet"/>
+<style>
+@media (min-width: 701px) { .devlog-page .dl-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style></head>
+<body class="archive-home devlog-page">
+<header>
+<nav aria-label="Main navigation" class="navbar">
+<div class="brand-lockup">
+<a aria-label="Fragments of Elior home" class="logo" href="index.html#hero">
+<img alt="Fragments of Elior logo" src="images/logo.png"/>
+</a>
+<p class="status-tag" role="status">
+<span aria-hidden="true" class="status-light">
+</span>
+<span class="status-full">
+       Work in progress
+      </span>
+<span class="status-short">
+       WIP
+      </span>
+</p>
+</div>
+<ul class="nav-links">
+<li>
+<a href="index.html#story">
+       Story
       </a>
+</li>
+<li>
+<a href="index.html#property">
+       Property
+      </a>
+</li>
+<li>
+<a href="index.html#incident">
+       Incident
+      </a>
+</li>
+<li>
+<a href="characters.html">
+       Characters
+      </a>
+</li>
+<li>
+<a href="mansion.html#rooms">
+       Rooms
+      </a>
+</li>
+<li>
+<a href="index.html#objects">
+       Objects
+      </a>
+</li>
+<li>
+<a aria-current="page" href="devlog.html">
+       Dev Log
+      </a>
+</li>
+<li>
+<a href="developer-record.html">
+       Developer
+      </a>
+</li>
+<li>
+<a href="index.html#contact">
+       Contact
+      </a>
+</li>
+</ul>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" type="button">
+     ☰
+    </button>
+</nav>
+</header>
+<main class="dl-main" id="top">
+<section class="dl-hero" id="overview">
+<p class="section-tag">
+     Fragments of Elior / Development
+    </p>
+<h1>
+     Behind the Development.
+    </h1>
+<p class="dl-lede">
+     From an idea to an interactive world.
+    </p>
+<p>
+     Follow the creation of Fragments of Elior through development milestones, technical challenges, creative decisions, and the ongoing construction of Blackthorn Manor.
+    </p>
+<dl class="dl-facts">
+<div>
+<dt>
+       Developer
+      </dt>
+<dd>
+       Independent / Solo
+      </dd>
+</div>
+<div>
+<dt>
+       Game Engine
+      </dt>
+<dd>
+       Godot 4
+      </dd>
+</div>
+<div>
+<dt>
+       Project Status
+      </dt>
+<dd>
+<span class="dl-status">
+        Work in Progress
+       </span>
+</dd>
+</div>
+<div><dt>Current Development Version</dt><dd>Alpha 0.2.2</dd></div></dl>
+</section>
+<nav aria-label="Development page navigation" class="dl-nav">
+<a href="#overview">
+     Overview
+    </a>
+<a href="#development-areas">
+     Development Areas
+    </a>
+<a href="#latest-updates">
+     Latest Updates
+    </a>
+<a href="#roadmap">
+     Roadmap
+    </a>
+</nav>
+<section class="dl-section" id="development-areas">
+<p class="section-tag">
+     Current Development
+    </p>
+<h2>
+     Building the Experience.
+    </h2>
+<div class="dl-area-grid">
+<article class="dl-area">
+<span class="dl-number">
+       01
+      </span>
+<h3>
+       Environment Development
+      </h3>
+<p>
+       Manor construction, room layouts, furnishings and materials.
+      </p>
+<span class="dl-status">
+       Work in Progress
+      </span>
+</article>
+<article class="dl-area">
+<span class="dl-number">
+       02
+      </span>
+<h3>
+       Narrative Development
+      </h3>
+<p>
+       Story, character backgrounds and chapter structure.
+      </p>
+<span class="dl-status">
+       Work in Progress
+      </span>
+</article>
+<article class="dl-area">
+<span class="dl-number">
+       03
+      </span>
+<h3>
+       Gameplay Systems
+      </h3>
+<p>
+       Player movement, interactions and environmental mechanics.
+      </p>
+<span class="dl-status">
+       Work in Progress
+      </span>
+</article>
+<article class="dl-area">
+<span class="dl-number">
+       04
+      </span>
+<h3>
+       Website Development
+      </h3>
+<p>
+       Companion website, character profiles and investigative archives.
+      </p>
+<span class="dl-status">
+       Work in Progress
+      </span>
+</article>
+</div>
+</section>
+<section class="dl-section" id="latest-updates">
+<p class="section-tag">
+     Project History
+    </p>
+<h2>
+     Development Timeline
+    </h2>
+<p class="dl-intro">
+     Explore milestones and the decisions behind them. Select an entry to read more.
+    </p>
+<div class="dl-timeline">
 
-      <ul class="nav-links">
-        <li><a href="index.html#property">Property</a></li>
-        <li><a href="index.html#incident">Incident</a></li>
-        <li><a href="index.html#residents">Residents</a></li>
-        <li><a href="mansion.html">Mansion</a></li>
-        <li><a href="developer-record.html">Developer</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
 
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-    </nav>
-  </header>
 
-  <main id="top">
-    <section class="section">
-      <div class="container">
-        <h1>Development Log</h1>
-        <p class="section-intro">
-          A behind-the-scenes record of design choices, progress, challenges, and lessons learned while building Fragments of Elior.
-        </p>
 
-        <a href="index.html#devlog" class="btn primary-btn devlog-home-btn">Back to Home</a>
 
-        <nav class="devlog-toc" aria-labelledby="devlog-toc-title">
-          <h2 id="devlog-toc-title">Table of Contents</h2>
-          <ul>
-            <li><a href="#resident-records">Creating the Recovered Resident Files</a></li>
-            <li><a href="#archive-redesign">Redesigning the Website as an Archive</a></li>
-            <li><a href="#mansion-blockout">Building the Mansion Structure</a></li>
-            <li><a href="#elior-room">Building Elior&rsquo;s Room</a></li>
-            <li><a href="#mansion-map">Mapping the Mansion</a></li>
-          </ul>
-        </nav>
 
-        <article id="resident-records" class="card dev-entry">
-          <p><strong>June 15, 2026</strong></p>
-          <h2>Creating the Recovered Resident Files</h2>
-          <p><strong>Goal:</strong> Present the characters as part of the investigation without turning the website into a collection of traditional biographies.</p>
-          <p><strong>What I Did:</strong> Reworked the Family Archive into recovered records with file statuses, classifications, evidence notes, sealed associations, and a corrupted final entry.</p>
-          <p><strong>Challenge:</strong> Giving each resident enough identity to feel important while withholding details that would reveal the game&rsquo;s central mystery too early.</p>
-          <p><strong>What I Learned:</strong> Interface structure can carry story. Labels, redactions, missing data, and restrained animation can create curiosity before the player reads the full text.</p>
-          <a href="#top" class="btn secondary-btn back-to-top-btn">Back to Top</a>
-        </article>
 
-        <article id="archive-redesign" class="card dev-entry">
-          <p><strong>June 11&ndash;15, 2026</strong></p>
-          <h2>Redesigning the Website as an Archive</h2>
-          <p><strong>Goal:</strong> Make the website feel like an extension of Fragments of Elior rather than a separate promotional page.</p>
-          <p><strong>What I Did:</strong> Reframed the homepage as Case 846, replaced the direct incident timeline with sealed records, added a property file, built a responsive work-in-progress indicator, and connected the mansion, developer record, and recovered-object sections.</p>
-          <p><strong>Challenge:</strong> Keeping the information understandable for visitors while preserving uncertainty and avoiding major story spoilers.</p>
-          <p><strong>What I Learned:</strong> A portfolio site can still communicate technical work clearly while using atmosphere, typography, and in-universe language to support the project&rsquo;s tone.</p>
-          <a href="#top" class="btn secondary-btn back-to-top-btn">Back to Top</a>
-        </article>
 
-        <article id="mansion-blockout" class="card dev-entry">
-          <p><strong>June 6, 2026</strong></p>
-          <h2>Building the Mansion Structure</h2>
-          <p><strong>Goal:</strong> Turn the mansion plan into a usable structural blockout that can support exploration and later environmental detail.</p>
-          <p><strong>What I Did:</strong> Generated mansion walls, tested floor geometry, converted foyer walls for more flexible editing, and built and reshaped the main foyer staircase.</p>
-          <p><strong>Challenge:</strong> Making the staircase and surrounding foyer fit the intended floor heights without disrupting movement through the entrance space.</p>
-          <p><strong>Next Step:</strong> Continue refining room connections and use the blockout to test scale, navigation, sightlines, and pacing.</p>
-          <a href="#top" class="btn secondary-btn back-to-top-btn">Back to Top</a>
-        </article>
 
-        <article id="elior-room" class="card dev-entry">
-          <h2>Building Elior&rsquo;s Room</h2>
-          <p><strong>Goal:</strong> Create a room that feels innocent, personal, and quietly unsettling.</p>
-          <p><strong>What I Did:</strong> Positioned the bed and teddy bear to be visible from the doorway, added furniture for function, and tested the space in play mode.</p>
-          <p><strong>Challenge:</strong> The room initially felt too full, then too empty. I had to find the right balance.</p>
-          <p><strong>What I Learned:</strong> Empty space can create tension when it feels intentional.</p>
-          <a href="#top" class="btn secondary-btn back-to-top-btn">Back to Top</a>
-        </article>
 
-        <article id="mansion-map" class="card dev-entry">
-          <h2>Mapping the Mansion</h2>
-          <p><strong>Goal:</strong> Build a layout that supports exploration and story progression.</p>
-          <p><strong>What I Did:</strong> Planned major rooms including Elior&rsquo;s room, the kitchen, living room, study, library, dining room, and bedrooms.</p>
-          <p><strong>Challenge:</strong> Making the mansion feel large without becoming confusing.</p>
-          <p><strong>Next Step:</strong> Continue refining room flow and begin adding environmental storytelling details.</p>
-          <a href="#top" class="btn secondary-btn back-to-top-btn">Back to Top</a>
-        </article>
-      </div>
-    </section>
-  </main>
 
-  <script src="script.js"></script>
+
+
+<h3 class="dl-month">Alpha 0.2 — Project Expansion</h3><details class="dl-entry" id="website-rework">
+<summary>
+<span class="dl-meta">Alpha 0.2.2 · Website Development</span>
+<span class="dl-entry-title">
+        Website Architecture &amp; Redesign
+       </span>
+<span class="dl-summary">
+        Reorganized the homepage and completed the baseline character archive.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Create a consistent, maintainable companion website.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Separated the official incident record, refined the homepage, consolidated shared styling and implemented a reusable footer.
+       </p>
+<p>
+<strong>
+         Next Step:
+        </strong>
+        Review remaining pages and verify navigation and responsive layouts.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><details class="dl-entry" id="interactive-environment">
+<summary>
+<span class="dl-meta">Alpha 0.2.1 · Gameplay Systems</span>
+<span class="dl-entry-title">
+        Interactive Environment Development
+       </span>
+<span class="dl-summary">
+        Continued work on interactive doors and environment assets.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Implemented door rotation animation and worked on material changes and asset imports in Godot.
+       </p>
+<p>
+<strong>
+         Next Step:
+        </strong>
+        Continue testing environmental interactions.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><details class="dl-entry" id="interior-design">
+<summary>
+<span class="dl-meta">Alpha 0.2.0 · Environment Development</span>
+<span class="dl-entry-title">
+        Interior Environment Design
+       </span>
+<span class="dl-summary">
+        Refined the manor’s rooms and Elior’s playroom.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Give each room a believable purpose and individual character.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Worked on furnishings, room layouts and playroom design.
+       </p>
+<p>
+<strong>
+         Next Step:
+        </strong>
+        Continue refining the interior before final detail and lighting passes.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><h3 class="dl-month">Alpha 0.1 — Investigative Development</h3><details class="dl-entry" id="investigative-archive">
+<summary>
+<span class="dl-meta">Alpha 0.1.2 · Website &amp; Narrative</span>
+<span class="dl-entry-title">
+        Investigative Archive Development
+       </span>
+<span class="dl-summary">
+        Developed the official record and independent investigation.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Developed the official incident record and the first four chapters of the unofficial record.
+       </p>
+<p>
+<strong>
+         Next Step:
+        </strong>
+        Continue expanding the independent investigation without revealing the central mystery.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><details class="dl-entry" id="resident-records">
+<summary>
+<span class="dl-meta">Alpha 0.1.1 · Website Development</span>
+<span class="dl-entry-title">
+        Creating the Recovered Resident Files
+       </span>
+<span class="dl-summary">
+        Present the characters as part of the investigation without turning the website into a collection of traditional biographies.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Present the characters as part of the investigation without turning the website into a collection of traditional biographies.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Reworked the Family Archive into recovered records with file statuses, classifications, evidence notes, sealed associations, and a corrupted final entry.
+       </p>
+<p>
+<strong>
+         Challenge:
+        </strong>
+        Giving each resident enough identity to feel important while withholding details that would reveal the game’s central mystery too early.
+       </p>
+<p>
+<strong>
+         What I Learned:
+        </strong>
+        Interface structure can carry story. Labels, redactions, missing data, and restrained animation can create curiosity before the player reads the full text.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><details class="dl-entry" id="archive-redesign">
+<summary>
+<span class="dl-meta">Alpha 0.1.0 · Website Development</span>
+<span class="dl-entry-title">
+        Redesigning the Website as an Archive
+       </span>
+<span class="dl-summary">
+        Make the website feel like an extension of Fragments of Elior rather than a separate promotional page.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Make the website feel like an extension of Fragments of Elior rather than a separate promotional page.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Reframed the homepage as Case 846, replaced the direct incident timeline with sealed records, added a property file, built a responsive work-in-progress indicator, and connected the mansion, developer record, and recovered-object sections.
+       </p>
+<p>
+<strong>
+         Challenge:
+        </strong>
+        Keeping the information understandable for visitors while preserving uncertainty and avoiding major story spoilers.
+       </p>
+<p>
+<strong>
+         What I Learned:
+        </strong>
+        A portfolio site can still communicate technical work clearly while using atmosphere, typography, and in-universe language to support the project’s tone.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><h3 class="dl-month">Alpha 0.0 — Project Foundations</h3><details class="dl-entry" id="elior-room">
+<summary>
+<span class="dl-meta">Alpha 0.0.3 · Environment Development</span>
+<span class="dl-entry-title">
+        Building Elior’s Room
+       </span>
+<span class="dl-summary">
+        Create a room that feels innocent, personal, and quietly unsettling.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Create a room that feels innocent, personal, and quietly unsettling.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Positioned the bed and teddy bear to be visible from the doorway, added furniture for function, and tested the space in play mode.
+       </p>
+<p>
+<strong>
+         Challenge:
+        </strong>
+        The room initially felt too full, then too empty. I had to find the right balance.
+       </p>
+<p>
+<strong>
+         What I Learned:
+        </strong>
+        Empty space can create tension when it feels intentional.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><details class="dl-entry" id="mansion-blockout">
+<summary>
+<span class="dl-meta">Alpha 0.0.2 · Environment Development</span>
+<span class="dl-entry-title">
+        Building the Mansion Structure
+       </span>
+<span class="dl-summary">
+        Turn the mansion plan into a usable structural blockout that can support exploration and later environmental detail.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Turn the mansion plan into a usable structural blockout that can support exploration and later environmental detail.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Generated mansion walls, tested floor geometry, converted foyer walls for more flexible editing, and built and reshaped the main foyer staircase.
+       </p>
+<p>
+<strong>
+         Challenge:
+        </strong>
+        Making the staircase and surrounding foyer fit the intended floor heights without disrupting movement through the entrance space.
+       </p>
+<p>
+<strong>
+         Next Step:
+        </strong>
+        Continue refining room connections and use the blockout to test scale, navigation, sightlines, and pacing.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details><details class="dl-entry" id="mansion-map">
+<summary>
+<span class="dl-meta">Alpha 0.0.1 · Environment Development</span>
+<span class="dl-entry-title">
+        Mapping the Mansion
+       </span>
+<span class="dl-summary">
+        Build a layout that supports exploration and story progression.
+       </span>
+<span class="dl-toggle">
+        View development entry
+       </span>
+</summary>
+<div class="dl-entry-body">
+<p>
+<strong>
+         Goal:
+        </strong>
+        Build a layout that supports exploration and story progression.
+       </p>
+<p>
+<strong>
+         What I Did:
+        </strong>
+        Planned major rooms including Elior’s room, the kitchen, living room, study, library, dining room, and bedrooms.
+       </p>
+<p>
+<strong>
+         Challenge:
+        </strong>
+        Making the mansion feel large without becoming confusing.
+       </p>
+<p>
+<strong>
+         Next Step:
+        </strong>
+        Continue refining room flow and begin adding environmental storytelling details.
+       </p>
+<a class="dl-return" href="#top">
+        Back to top ↑
+       </a>
+</div>
+</details></div>
+</section>
+<section class="dl-section" id="roadmap">
+<p class="section-tag">
+     Looking Ahead
+    </p>
+<h2>
+     Development Roadmap
+    </h2>
+<p class="dl-intro">
+     Milestones may overlap as development progresses. No release date has been established.
+    </p>
+<ol class="dl-roadmap">
+<li>
+<span class="dl-number">
+       01
+      </span>
+<div>
+<h3>
+        Project Foundations
+       </h3>
+<p>
+        Core concept, narrative direction and project architecture.
+       </p>
+</div>
+<span class="dl-road-status established">
+       Established
+      </span>
+</li>
+<li>
+<span class="dl-number">
+       02
+      </span>
+<div>
+<h3>
+        Environment Development
+       </h3>
+<p>
+        Manor structure, furnishings and materials.
+       </p>
+</div>
+<span class="dl-road-status in-progress">
+       In Progress
+      </span>
+</li>
+<li>
+<span class="dl-number">
+       03
+      </span>
+<div>
+<h3>
+        Core Gameplay Systems
+       </h3>
+<p>
+        Player controls, interactions and environmental mechanics.
+       </p>
+</div>
+<span class="dl-road-status in-progress">
+       In Progress
+      </span>
+</li>
+<li>
+<span class="dl-number">
+       04
+      </span>
+<div>
+<h3>
+        Chapter Development
+       </h3>
+<p>
+        Implementation of the seven narrative fragments.
+       </p>
+</div>
+<span class="dl-road-status in-progress">
+       In Progress
+      </span>
+</li>
+<li>
+<span class="dl-number">
+       05
+      </span>
+<div>
+<h3>
+        Atmosphere &amp; Polish
+       </h3>
+<p>
+        Lighting, sound design, visual effects and final assets.
+       </p>
+</div>
+<span class="dl-road-status planned">
+       Planned
+      </span>
+</li>
+<li>
+<span class="dl-number">
+       06
+      </span>
+<div>
+<h3>
+        Testing &amp; Optimization
+       </h3>
+<p>
+        Gameplay testing, performance and bug resolution.
+       </p>
+</div>
+<span class="dl-road-status planned">
+       Planned
+      </span>
+</li>
+<li>
+<span class="dl-number">
+       07
+      </span>
+<div>
+<h3>
+        Game Release
+       </h3>
+<p>
+        Final preparation and distribution.
+       </p>
+</div>
+<span class="dl-road-status planned">
+       Planned
+      </span>
+</li>
+</ol>
+</section>
+<div class="dl-end">
+<a class="btn secondary-btn" href="index.html#devlog">
+     Back to Home
+    </a>
+<a class="dl-return" href="#top">
+     Back to top ↑
+    </a>
+</div>
+</main>
+<div id="site-footer">
+</div>
+<script src="script.js">
+</script>
+<script src="footer.js">
+</script>
 </body>
 </html>
-

@@ -1,335 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Mansion | Fragments of Elior</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <header>
-    <nav class="navbar" aria-label="Main navigation">
-      <a class="logo" href="index.html#hero" aria-label="Fragments of Elior home">
-        <img src="images/logo.png" alt="Fragments of Elior logo">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Blackthorn Manor | Fragments of Elior</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mansion.css"></head>
+<body class="archive-home manor-page"><header>
+<nav aria-label="Main navigation" class="navbar">
+<div class="brand-lockup">
+<a aria-label="Fragments of Elior home" class="logo" href="index.html#hero">
+<img alt="Fragments of Elior logo" src="images/logo.png"/>
+</a>
+<p class="status-tag" role="status">
+<span aria-hidden="true" class="status-light">
+</span>
+<span class="status-full">
+       Work in progress
+      </span>
+<span class="status-short">
+       WIP
+      </span>
+</p>
+</div>
+<ul class="nav-links">
+<li>
+<a href="index.html#story">
+       Story
       </a>
-
-      <ul class="nav-links">
-        <li><a href="index.html#property">Property</a></li>
-        <li><a href="index.html#incident">Incident</a></li>
-        <li><a href="characters.html">Residents</a></li>
-        <li><a href="index.html#objects">Objects</a></li>
-        <li><a href="devlog.html">Dev Log</a></li>
-        <li><a href="developer-record.html">Developer</a></li>
-        <li><a href="#overview">Listing</a></li>
-        <li><a href="#layout">Layout</a></li>
-      </ul>
-
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section class="section">
-      <div class="container">
-        <h1>The Mansion</h1>
-        <p class="section-intro">
-          A closer look at the house, its rooms, its history, and the details that shape the horror of Fragments of Elior.
-        </p>
-        <a href="index.html#rooms" class="btn primary-btn mansion-page-btn">Return to Main Page</a>
-
-        <nav class="mansion-toc" aria-labelledby="mansion-toc-title">
-          <p class="mansion-toc-label">Estate Dossier</p>
-          <h2 id="mansion-toc-title">Explore Blackthorn Estate</h2>
-          <ul>
-            <li><a href="#overview">Real Estate Listing</a></li>
-            <li><a href="#layout">Mansion Layout</a></li>
-            <li><a href="#rooms">Important Rooms</a></li>
-            <li><a href="#objects">Key Objects</a></li>
-            <li><a href="#history">Family History</a></li>
-            <li><a href="#presence">The Presence</a></li>
-          </ul>
-        </nav>
-
-        <section id="overview" class="card mansion-detail real-estate-listing">
-          <div class="archived-listing">
-            <div class="listing-photo" role="img" aria-label="An old real estate flyer showing a secluded mansion at night">
-              <div class="listing-photo-house">
-                <span></span>
-              </div>
-              <div class="listing-photo-windows">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <p>Original MLS Photograph</p>
-            </div>
-
-            <div class="archive-paper">
-              <p class="listing-label">Archived Posting / 1998</p>
-              <h2>Historic Secluded Estate</h2>
-              <p class="archive-price">$480,000</p>
-              <p>
-                Graceful private residence surrounded by mature trees and quiet grounds. Original woodwork,
-                generous room sizes, and unmatched privacy for a buyer seeking a home with character.
-              </p>
-
-              <ul class="listing-features archived-features">
-                <li>Grand entryway with original staircase and hand-carved trim</li>
-                <li>Formal living room, private study, dining room, and upper bedrooms</li>
-                <li>Long driveway and wooded lot with limited neighboring visibility</li>
-                <li>Partially furnished; personal items may remain with the property</li>
-              </ul>
-            </div>
-          </div>
-
-          <aside class="updated-listing" aria-label="Updated listing details">
-            <p class="listing-label">Updated Listing / Internal Revision</p>
-            <h2>Estate at 17 Briar Hollow Road</h2>
-            <p class="listing-address">Hollow Creek County, secluded private acreage</p>
-
-            <div class="listing-status-row">
-              <span class="listing-status">Status: Relisted</span>
-              <span>Vacant Family Estate</span>
-            </div>
-
-            <div class="listing-facts">
-              <span><small>Current Asking Price</small>$246,846</span>
-              <span><small>Estimated Market Value</small>$612,000</span>
-              <span><small>Days on Market</small>2,846 days</span>
-              <span><small>Listed Duration</small>Approx. 8 years</span>
-              <span><small>Bedrooms</small>6</span>
-              <span><small>Bathrooms</small>4</span>
-              <span><small>Reported Size</small>6,800 sq. ft.</span>
-            </div>
-
-            <div class="listing-copy">
-              <div class="listing-subsection">
-                <h3>Property Overview</h3>
-                <p>
-                  Tucked deep within the wooded countryside of Hollow Creek County, Blackthorn Estate stands as
-                  one of the region's oldest surviving residential properties. Built in the late 19th century,
-                  the estate combines historic architecture, expansive living space, and unmatched privacy across
-                  several secluded acres.  Utilities Active.
-                </p>
-              </div>
-
-              <div class="listing-subsection">
-                <h3>Interior Details</h3>
-                <p>
-                  The residence includes multiple private quarters, a formal dining area, sitting rooms, a
-                  dedicated office space, an upper-level children's wing, and a private study containing preserved
-                  records from previous ownership. Original woodwork, preserved stone detailing, and custom
-                  interior craftsmanship remain largely untouched. 
-                </p>
-              </div>
-
-              <div class="listing-subsection">
-                <h3>Included With Sale</h3>
-                <p>
-                  Large portions of the estate have been preserved in their original condition, offering a rare
-                  opportunity for restoration enthusiasts, private collectors, or buyers seeking a secluded retreat
-                  away from modern development. Property includes archived records, personal belongings left by
-                  previous occupants, and various locked storage areas to be transferred as-is to the future owner.
-                </p>
-              </div>
-            </div>
-
-            <h3 class="listing-section-title">Known Conditions</h3>
-            <ul class="listing-features">
-              <li>Portions of the property may require structural attention due to estate age</li>
-              <li>Intermittent electrical instability has been reported in isolated sections of the home</li>
-              <li>The property has remained vacant for an extended period of time</li>
-              <li>Nighttime tours are unavailable; serious inquiries only</li>
-              <li>Entry hall acoustics may produce footsteps from unoccupied floors</li>
-              <li>Master bedroom door has been repaired three times since vacancy</li>
-              <li>Study includes built-in shelving, locked storage, and sealed wall damage</li>
-              <li>Some mirrors, portraits, and nursery items are excluded from removal</li>
-            </ul>
-
-            <div class="listing-note">
-              <h3>Disclosure Notice</h3>
-              <p>
-              Property is associated with a previously documented residential incident involving 
-              former occupants of the estate. Due to the condition and age of archived investigative 
-              materials, portions of the historical record remain incomplete or unavailable.
-              </p>
-              <p>
-              Certain areas of the residence were temporarily restricted during the original investigation
-               and subsequent estate processing procedures. Restrictions have since been lifted.
-              </p>
-
-              <p>
-              Buyer acknowledges purchase of property in current condition and accepts all remaining
-              contents, records, and archived materials as-is.
-              </p>
-            </div>
-          </aside>
-        </section>
-
-        <section id="layout" class="card mansion-detail estate-record-section">
-          <p class="estate-record-label">Property Survey / Structural Record</p>
-          <h2>Mansion Layout</h2>
-          <p class="estate-record-intro">The surviving floor plans agree on the exterior dimensions. Interior measurements remain inconsistent between surveys.</p>
-
-          <div class="estate-record-grid layout-record-grid">
-            <article>
-              <span>Ground Floor</span>
-              <h3>Public Rooms</h3>
-              <p>The foyer connects the formal living room, dining room, kitchen, and study. Most recorded movement begins here.</p>
-              <small>Survey note: Hallway length differs between reports.</small>
-            </article>
-            <article>
-              <span>Upper Floor</span>
-              <h3>Private Quarters</h3>
-              <p>Family bedrooms and the children's wing occupy the upper level. Several doors were omitted from the latest property diagram.</p>
-              <small>Survey note: One room number appears twice.</small>
-            </article>
-            <article>
-              <span>Service Level</span>
-              <h3>Storage and Utilities</h3>
-              <p>Maintenance corridors, storage areas, and utility access remain partially documented. Entry is not included in standard tours.</p>
-              <small>Survey note: Access point sealed during prior review.</small>
-            </article>
-          </div>
-
-          <div class="estate-warning">
-            <strong>Navigation Advisory</strong>
-            <p>Visitors are instructed to mark completed rooms. Previous assessment notes describe returning to areas that were not entered.</p>
-          </div>
-        </section>
-
-        <section id="rooms" class="card mansion-detail estate-record-section">
-          <p class="estate-record-label">Property Survey Registry</p>
-          <h2>Important Rooms</h2>
-          <p class="estate-record-intro">Six areas recur throughout property records and recovered case materials. Their current classifications are listed below.</p>
-
-          <div class="estate-record-grid room-record-grid">
-            <article>
-              <span>Living Room</span>
-              <p class="estate-record-status restricted">Restricted</p>
-              <p>Final gathering location. Numerous inconsistencies remain between witness statements and physical evidence.</p>
-            </article>
-            <article>
-              <span>Marcus's Office</span>
-              <p class="estate-record-status disputed">Classification Disputed</p>
-              <p>Recovered electronics contain activity logs beyond the documented occupancy period.</p>
-            </article>
-            <article>
-              <span>Elior's Playroom</span>
-              <p class="estate-record-status active-review">Active Review</p>
-              <p>Objects within the room appear repeatedly throughout unrelated case materials.</p>
-            </article>
-            <article>
-              <span>Blanche's Room</span>
-              <p class="estate-record-status archived">Archived</p>
-              <p>Personal effects remain undisturbed despite multiple documented entries.</p>
-            </article>
-            <article>
-              <span>Kitchen</span>
-              <p class="estate-record-status archived">Archived</p>
-              <p>Recovered glass and surface damage do not correspond with the condition described in the final occupancy report.</p>
-            </article>
-            <article>
-              <span>Hallways</span>
-              <p class="estate-record-status archived">Archived</p>
-              <p>Measurements vary between visits. No structural alteration has been approved or documented.</p>
-            </article>
-          </div>
-        </section>
-
-        <section id="objects" class="card mansion-detail estate-record-section">
-          <p class="estate-record-label">Evidence Index / Seven Recurring Entries</p>
-          <h2>Key Objects</h2>
-          <p class="estate-record-intro">Seven objects appear repeatedly across inventories, photographs, and witness statements. Public descriptions remain sealed while recovery review is active.</p>
-
-          <div class="fragment-record-list" aria-label="Seven archived object records">
-            <div><span>Archived Entry 1</span><strong>Sealed</strong><small>Location record withheld</small></div>
-            <div><span>Archived Entry 2</span><strong>Sealed</strong><small>Chain of custody incomplete</small></div>
-            <div><span>Archived Entry 3</span><strong>Sealed</strong><small>Photographic reference retained</small></div>
-            <div><span>Archived Entry 4</span><strong>Sealed</strong><small>Recovered from private quarters</small></div>
-            <div><span>Archived Entry 5</span><strong>Sealed</strong><small>Witness association disputed</small></div>
-            <div><span>Archived Entry 6</span><strong>Sealed</strong><small>Inventory number reassigned</small></div>
-            <div class="corrupted-fragment"><span>Archived Entry 7</span><strong>Corrupted</strong><small>File data unrecoverable</small></div>
-          </div>
-
-          <p class="estate-record-footnote">The objects are cataloged separately, but several reports describe them being found together.</p>
-        </section>
-
-        <section id="history" class="card mansion-detail estate-record-section">
-          <p class="estate-record-label">Occupancy Record / Incomplete</p>
-          <h2>Family History</h2>
-          <p class="estate-record-intro">The official record identifies four related occupants. Surviving documents disagree on when the household ceased to occupy the estate.</p>
-
-          <div class="family-record-grid">
-            <article>
-              <span>Marcus Carter</span>
-              <strong>Former Occupant</strong>
-              <p>Employment and workstation records continue beyond the final verified property filing.</p>
-            </article>
-            <article>
-              <span>Julia Carter</span>
-              <strong>Former Occupant</strong>
-              <p>Statements concerning her final period at the estate remain sealed or materially incomplete.</p>
-            </article>
-            <article>
-              <span>Elior</span>
-              <strong>Child Resident</strong>
-              <p>Personal effects are documented in rooms where they were not included in the original inventory.</p>
-            </article>
-            <article>
-              <span>Blanche</span>
-              <strong>Former Occupant</strong>
-              <p>Her name appears throughout archived testimony, though the surrounding passages were removed.</p>
-            </article>
-          </div>
-
-          <div class="redacted-record">
-            <span>Supplemental Occupancy Record</span>
-            <i aria-label="Redacted information"></i>
-            <i class="short" aria-label="Redacted information"></i>
-            <p>No corresponding name appears in the property deed, census record, or family archive.</p>
-          </div>
-        </section>
-
-        <section id="presence" class="card mansion-detail estate-record-section presence-record">
-          <p class="estate-record-label">Uncatalogued Record / Access Limited</p>
-          <h2>The Presence</h2>
-          <div class="presence-record-layout">
-            <div>
-              <p class="estate-record-intro">Several archived records reference an individual who does not appear in any official documentation.</p>
-              <p>Every attempt to recover the original name has failed. Some records suggest the figure arrived after the incident. Others suggest it was already there.</p>
-              <p>Descriptions vary, but the reports share one detail: the observer believed it was aware of being documented.</p>
-            </div>
-
-            <aside class="corrupted-evidence" aria-label="Corrupted evidence summary">
-              <span>File Status</span>
-              <strong>Corrupted</strong>
-              <dl>
-                <div><dt>Classification</dt><dd>Unknown</dd></div>
-                <div><dt>Origin</dt><dd>Unverified</dd></div>
-                <div><dt>Evidence</dt><dd>Unavailable</dd></div>
-                <div><dt>Access</dt><dd>Restricted</dd></div>
-              </dl>
-            </aside>
-          </div>
-
-          <p class="presence-final-line">Do not assume an empty room is unoccupied.</p>
-        </section>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>Fragments of Elior | Blackthorn Estate dossier / Case 846</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+</li>
+<li>
+<a href="index.html#property">
+       Property
+      </a>
+</li>
+<li>
+<a href="index.html#incident">
+       Incident
+      </a>
+</li>
+<li>
+<a href="characters.html">
+       Characters
+      </a>
+</li>
+<li>
+<a href="mansion.html#rooms">
+       Rooms
+      </a>
+</li>
+<li>
+<a href="index.html#objects">
+       Objects
+      </a>
+</li>
+<li>
+<a aria-current="page" href="devlog.html">
+       Dev Log
+      </a>
+</li>
+<li>
+<a href="developer-record.html">
+       Developer
+      </a>
+</li>
+<li>
+<a href="index.html#contact">
+       Contact
+      </a>
+</li>
+</ul>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" type="button">
+     ☰
+    </button>
+</nav>
+</header>
+<main id="top" class="mn-main">
+<section class="mn-hero" aria-labelledby="mn-title"><div><p class="section-tag">Fragments of Elior / The Environment</p><h1 id="mn-title">Blackthorn Manor</h1><p class="mn-lede">Every room holds a memory. Not every memory has faded.</p><p>Beyond the secluded exterior lies a home shaped by the lives of its former occupants. Explore its architecture, private spaces and surrounding landscape.</p><a class="btn secondary-btn" href="index.html#property">View Property Record</a></div><figure><img src="images/mansion-placeholder.png" alt="Blackthorn Manor exterior preview placeholder"><figcaption>Exterior preview — final environment imagery pending</figcaption></figure><dl class="mn-facts"><div><dt>Property address</dt><dd>846 Veylcrest Trace</dd></div><div><dt>Jurisdiction</dt><dd>Ashford County</dd></div><div><dt>Property status</dt><dd>Vacant</dd></div></dl></section>
+<nav class="mn-nav" aria-label="Manor sections"><a href="#overview">Overview</a><a href="#architecture">Architecture</a><a href="#layout">Floor Plans</a><a href="#rooms">Room Directory</a><a href="#grounds">Grounds</a></nav>
+<section id="overview" class="mn-section"><p class="section-tag">The Residence</p><h2>A Home Built with Purpose.</h2><p>Designed by Marcus Blackthorn as a private family residence, the manor combines modern amenities, custom craftsmanship and secluded surroundings. Its spaces reflect the interests and daily routines of the Blackthorn household.</p><a href="characters.html" class="mn-link">Explore the Character Archive →</a></section>
+<section id="architecture" class="mn-section"><p class="section-tag">Design &amp; Structure</p><h2>Architecture</h2><div class="mn-two"><article class="mn-card mn-pad"><h3>Modern Residential Design</h3><p>A custom-built residence balancing shared family spaces with private rooms, dedicated workspaces and modern fixtures.</p></article><article class="mn-card mn-pad"><h3>Interior Character</h3><p>Individual furnishings and room arrangements reflect the personalities and needs of the household, giving each space its own identity.</p></article></div></section>
+<section id="layout" class="mn-section"><p class="section-tag">Spatial Overview</p><h2>Explore the Layout.</h2><p>Floor plans will be added when the in-game layout is ready for public preview.</p><div class="mn-two"><article class="mn-card mn-pad"><h3>Ground Floor</h3><div class="mn-plan"><span>Floor plan pending</span></div><p>Shared living spaces, private workspaces and household facilities.</p><a class="mn-link" href="#ground-floor">Browse ground-floor rooms →</a></article><article class="mn-card mn-pad"><h3>Upper Floor</h3><div class="mn-plan"><span>Floor plan pending</span></div><p>Private family quarters, play spaces and reading areas.</p><a class="mn-link" href="#upper-floor">Browse upper-floor rooms →</a></article></div></section>
+<section id="rooms" class="mn-section"><p class="section-tag">Interior Directory</p><h2>Beyond the Front Door.</h2><p>Discover the spaces that make up Blackthorn Manor. Interior previews will be added as development progresses.</p><div class="mn-floor" id="ground-floor"><h3>Ground floor</h3><div class="mn-room-grid"><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Grand Foyer</h4><p>The central arrival space, organized around the main staircase.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Living Room</h4><p>A family gathering space centered on the fireplace.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Reading Nook</h4><p>A quieter space for reading and relaxation.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Dining Room</h4><p>A formal setting for shared meals.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Kitchen</h4><p>A practical family kitchen with an island and pantry.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Marcus’s Office</h4><p>A dedicated workspace for programming and research.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Julia’s Study</h4><p>A private study with bookshelves and space for meetings.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Blanche’s Bedroom</h4><p>A private retreat designed for comfort.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Garage &amp; Utility Area</h4><p>Vehicle storage and everyday household utilities.</p><span class="mn-status">Work in progress</span></div></article></div></div><div class="mn-floor" id="upper-floor"><h3>Upper floor</h3><div class="mn-room-grid"><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Master Suite</h4><p>Private bedroom, bathroom and walk-in closet.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Elior’s Bedroom</h4><p>A personal space for rest and childhood routines.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Elior’s Playroom</h4><p>A room for imaginative play, toys and creative activities.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Library</h4><p>A quiet space for books and reading.</p><span class="mn-status">Work in progress</span></div></article><article class="mn-card"><div class="mn-room-image" aria-hidden="true"><span>INTERIOR PREVIEW PENDING</span></div><div class="mn-room-copy"><h4>Upper Hall &amp; Bathroom</h4><p>Circulation and shared facilities serving the upper level.</p><span class="mn-status">Work in progress</span></div></article></div></div></section>
+<section id="grounds" class="mn-section"><p class="section-tag">The Surroundings</p><h2>Beyond the Walls.</h2><div class="mn-two"><article class="mn-card mn-pad"><h3>Secluded Woodland</h3><p>Dense forest surrounds the property, separating the residence from the surrounding community.</p></article><article class="mn-card mn-pad"><h3>Mountain Views</h3><p>A cleared backyard opens toward the mountain landscape, contrasting with the enclosed woodland around the manor.</p></article></div></section>
+<div class="mn-end"><a class="btn secondary-btn" href="index.html#rooms">Return to Home</a><a class="btn secondary-btn" href="#top">Back to Top</a></div></main><div id="site-footer"></div><script src="script.js"></script><script src="footer.js"></script></body></html>

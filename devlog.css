@@ -1,0 +1,261 @@
+/* Development Log — page-specific styling */
+.devlog-page .dl-main { width:90%; max-width:1200px; margin:0 auto; padding:60px 0 80px; }
+.devlog-page .dl-hero { padding:clamp(24px,5vw,56px); background:linear-gradient(135deg,#191816,#121214); border:1px solid rgba(184,165,116,.3); border-left:4px solid #8b1e1f; box-shadow:0 15px 35px #0005; }
+.devlog-page .dl-main h1,.devlog-page .dl-main h2,.devlog-page .dl-main h3 { font-family:Cinzel,serif; color:#f3eee5; }
+.devlog-page .dl-main h1 { font-size:clamp(2rem,5vw,3.6rem); margin:12px 0; }
+.devlog-page .dl-main h2 { font-size:clamp(1.6rem,3vw,2.3rem); margin:10px 0 24px; }
+.devlog-page .dl-lede { color:#b8a574; font-style:italic; font-size:1.1rem; margin-bottom:20px; }
+.devlog-page .dl-hero > p:not(.section-tag) { max-width:850px; line-height:1.8; }
+.devlog-page .dl-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; margin-top:32px; padding-top:24px; border-top:1px solid #b8a57440; }
+.devlog-page .dl-facts dt,.devlog-page .dl-meta { color:#b8a574; font:600 .72rem Montserrat,sans-serif; letter-spacing:1.5px; text-transform:uppercase; }
+.devlog-page .dl-facts dd { margin:10px 0 0; color:#f3eee5; }
+.devlog-page .dl-nav { display:flex; flex-wrap:wrap; justify-content:space-evenly; gap:18px; padding:20px; margin-top:24px; background:#151515; border:1px solid #b8a57433; }
+.devlog-page .dl-nav a,.devlog-page .dl-return { color:#b8a574; font-size:.85rem; }
+.devlog-page .dl-nav a { text-transform:uppercase; letter-spacing:1px; }
+.devlog-page .dl-main a:hover { color:#f3eee5; }
+.devlog-page .dl-section { margin-top:64px; scroll-margin-top:110px; }
+.devlog-page .dl-area-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.devlog-page .dl-area { display:flex; flex-direction:column; align-items:flex-start; gap:14px; padding:28px; background:linear-gradient(135deg,#191816,#121214); border:1px solid #b8a57440; border-top:2px solid #b8a574; transition:transform .3s,border-color .3s; }
+.devlog-page .dl-area:hover { transform:translateY(-4px); border-color:#b8a574; }
+.devlog-page .dl-number { color:#b8a574; font:600 1.5rem Cinzel,serif; }
+.devlog-page .dl-area h3 { font-size:1.25rem; }
+.devlog-page .dl-area p,.devlog-page .dl-intro { color:#cfcfcf; line-height:1.8; }
+.devlog-page .dl-status { display:inline-flex; align-items:center; gap:8px; padding:7px 10px; border:1px solid #c99a5660; background:#c99a5610; color:#c99a56; font:600 .65rem Montserrat,sans-serif; text-transform:uppercase; letter-spacing:1px; animation:status-flicker 4s infinite; }
+.devlog-page .dl-area .dl-status { margin-top:auto; }
+.devlog-page .dl-status::before { content:""; width:6px; height:6px; flex-shrink:0; border-radius:50%; background:#ff9b26; box-shadow:0 0 7px #ff8c00; animation:status-pulse 1.8s ease-in-out infinite; }
+.devlog-page .dl-area:nth-child(2) .dl-status { animation-delay:-1s; }
+.devlog-page .dl-area:nth-child(3) .dl-status { animation-delay:-2s; }
+.devlog-page .dl-area:nth-child(4) .dl-status { animation-delay:-3s; }
+.devlog-page .dl-timeline { border-left:1px solid #b8a57450; padding-left:24px; margin:28px 0 0 5px; }
+.devlog-page .dl-month { margin:30px 0 16px; font-size:1rem; }
+.devlog-page .dl-entry { position:relative; margin:0 0 16px; border:1px solid #b8a57440; background:#191816; scroll-margin-top:110px; }
+.devlog-page .dl-entry::before { content:""; position:absolute; left:-30px; top:28px; width:9px; height:9px; background:#b8a574; border-radius:50%; }
+.devlog-page .dl-entry summary { display:grid; gap:12px; padding:24px; cursor:pointer; list-style:none; }
+.devlog-page .dl-entry summary::-webkit-details-marker { display:none; }
+.devlog-page .dl-entry summary:hover,.devlog-page .dl-entry[open] summary { background:#24211c; }
+.devlog-page .dl-entry-title { font:600 clamp(1.1rem,2.5vw,1.5rem) Cinzel,serif; color:#f3eee5; }
+.devlog-page .dl-summary { color:#cfcfcf; }
+.devlog-page .dl-toggle { display:flex; justify-content:space-between; color:#b8a574; font-size:.75rem; text-transform:uppercase; letter-spacing:1px; }
+.devlog-page .dl-toggle::after { content:"+"; font-size:1.2rem; }
+.devlog-page .dl-entry[open] .dl-toggle::after { content:"−"; }
+.devlog-page .dl-entry-body { padding:24px; border-top:1px solid #b8a57433; }
+.devlog-page .dl-entry-body p { margin-bottom:16px; line-height:1.8; }
+.devlog-page .dl-entry-body strong { color:#b8a574; }
+.devlog-page .dl-roadmap { list-style:none; padding:0; margin:24px 0 0; border:1px solid #b8a57433; background:#151515; }
+.devlog-page .dl-roadmap li { display:grid; grid-template-columns:48px minmax(0,1fr) auto; align-items:center; gap:18px; padding:24px; }
+.devlog-page .dl-roadmap li+li { border-top:1px solid #b8a57433; }
+.devlog-page .dl-roadmap h3 { font-size:1.1rem; margin-bottom:8px; }
+.devlog-page .dl-roadmap p { font-size:.9rem; }
+.devlog-page .dl-road-status { font-size:.75rem; text-transform:uppercase; color:#aaa; }
+.devlog-page .dl-road-status.established { color:#7ba58a; }
+.devlog-page .dl-road-status.in-progress { color:#c99a56; }
+.devlog-page .dl-end { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-top:40px; }
+.devlog-page .dl-main :focus-visible { outline:2px solid #b8a574; outline-offset:4px; }
+@media(max-width:700px) { .devlog-page .dl-main { padding:36px 0 60px; } .devlog-page .dl-area-grid,.devlog-page .dl-facts { grid-template-columns:1fr; } .devlog-page .dl-section { margin-top:44px; } .devlog-page .dl-roadmap li { grid-template-columns:36px minmax(0,1fr); padding:18px; } .devlog-page .dl-road-status { grid-column:2; } .devlog-page .dl-entry summary,.devlog-page .dl-entry-body { padding:18px; } }
+@media(prefers-reduced-motion:reduce) { .devlog-page .dl-status,.devlog-page .dl-status::before { animation:none; } .devlog-page .dl-area { transition:none; } .devlog-page .dl-area:hover { transform:none; } }
+
+/* ========================================
+   Development Log - Compact Layout
+======================================== */
+
+/* Overall Page Spacing */
+
+.devlog-page .dl-main {
+    padding: 40px 0 60px;
+    font-size: 0.95rem;
+}
+
+/* Hero Section */
+
+.devlog-page .dl-hero {
+    padding: clamp(20px, 3vw, 36px);
+}
+
+.devlog-page .dl-main h1 {
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    margin: 8px 0;
+}
+
+.devlog-page .dl-main h2 {
+    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+    margin: 8px 0 18px;
+}
+
+.devlog-page .dl-lede {
+    font-size: 1rem;
+    margin-bottom: 14px;
+}
+
+.devlog-page .dl-hero > p:not(.section-tag) {
+    line-height: 1.65;
+}
+
+/* Project Information */
+
+.devlog-page .dl-facts {
+    gap: 16px;
+    margin-top: 22px;
+    padding-top: 18px;
+}
+
+.devlog-page .dl-facts dd {
+    margin-top: 6px;
+    font-size: 0.9rem;
+}
+
+/* Section Navigation */
+
+.devlog-page .dl-nav {
+    gap: 12px;
+    padding: 12px 16px;
+    margin-top: 18px;
+}
+
+.devlog-page .dl-nav a {
+    font-size: 0.78rem;
+}
+
+/* Section Spacing */
+
+.devlog-page .dl-section {
+    margin-top: 42px;
+}
+
+/* Development Category Cards */
+
+.devlog-page .dl-area-grid {
+    gap: 16px;
+}
+
+.devlog-page .dl-area {
+    padding: 18px;
+    gap: 10px;
+}
+
+.devlog-page .dl-number {
+    font-size: 1.2rem;
+}
+
+.devlog-page .dl-area h3 {
+    font-size: 1.1rem;
+}
+
+.devlog-page .dl-area p,
+.devlog-page .dl-intro {
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+.devlog-page .dl-status {
+    padding: 5px 8px;
+}
+
+/* Development Timeline */
+
+.devlog-page .dl-timeline {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.devlog-page .dl-month {
+    margin: 22px 0 12px;
+    font-size: 0.9rem;
+}
+
+.devlog-page .dl-entry {
+    margin-bottom: 12px;
+}
+
+.devlog-page .dl-entry::before {
+    left: -26px;
+    top: 22px;
+}
+
+.devlog-page .dl-entry summary {
+    padding: 16px 20px;
+    gap: 8px;
+}
+
+.devlog-page .dl-entry-title {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.devlog-page .dl-summary {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.devlog-page .dl-toggle {
+    font-size: 0.68rem;
+}
+
+.devlog-page .dl-entry-body {
+    padding: 18px 20px;
+}
+
+.devlog-page .dl-entry-body p {
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+/* Development Roadmap */
+
+.devlog-page .dl-roadmap {
+    margin-top: 18px;
+}
+
+.devlog-page .dl-roadmap li {
+    grid-template-columns: 36px minmax(0, 1fr) auto;
+    gap: 14px;
+    padding: 16px 20px;
+}
+
+.devlog-page .dl-roadmap h3 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.devlog-page .dl-roadmap p {
+    font-size: 0.85rem;
+}
+
+.devlog-page .dl-road-status {
+    font-size: 0.7rem;
+}
+
+/* Bottom Navigation */
+
+.devlog-page .dl-end {
+    margin-top: 28px;
+    gap: 12px;
+}
+
+/* Compact Mobile Layout */
+
+@media (max-width: 700px) {
+
+    .devlog-page .dl-main {
+        padding: 28px 0 40px;
+    }
+
+    .devlog-page .dl-section {
+        margin-top: 32px;
+    }
+
+    .devlog-page .dl-area {
+        padding: 16px;
+    }
+
+    .devlog-page .dl-entry summary,
+    .devlog-page .dl-entry-body {
+        padding: 14px;
+    }
+
+    .devlog-page .dl-roadmap li {
+        grid-template-columns: 28px minmax(0, 1fr);
+        padding: 14px;
+        gap: 10px;
+    }
+
+}

@@ -1,0 +1,811 @@
+
+/* ========================================
+   Associated Persons Archive
+   ======================================== */
+
+/* Archive Introduction */
+
+.archive-introduction {
+  max-width: 760px;
+  margin-top: 24px;
+}
+
+.archive-introduction p {
+  color: #cfcfcf;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.archive-introduction p + p {
+  margin-top: 16px;
+}
+
+/* Archive Navigation */
+
+.archive-cover-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+#file-index-title {
+  scroll-margin-top: 100px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 600px) {
+
+  .archive-cover-navigation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .archive-cover-navigation .btn {
+    text-align: center;
+  }
+
+}
+
+
+/* Character Archive Cover */
+
+.character-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  border-left: 4px solid #8b1e1f;
+}
+
+.character-cover .dossier-cover-copy {
+  width: 100%;
+  max-width: 900px;
+}
+
+.character-cover .archive-introduction {
+  max-width: 850px;
+}
+
+.character-cover .archive-cover-navigation {
+  padding-top: 24px;
+  border-top: 1px solid rgba(184, 165, 116, 0.2);
+}
+
+.character-cover::before,
+.character-cover::after {
+  content: none;
+}
+
+
+/* Featured Protagonist Section */
+
+.protagonist-section {
+  margin-top: 60px;
+  scroll-margin-top: 100px;
+}
+
+.character-section-heading {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(184, 165, 116, 0.25);
+}
+
+.character-section-heading h2 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #f3eee5;
+  margin-top: 10px;
+}
+
+.protagonist-profile {
+  display: grid;
+  grid-template-columns: 0.4fr 1.6fr;
+  align-items: center;
+  gap: 40px;
+  padding: 32px;
+  background: linear-gradient(
+    135deg,
+    #191816,
+    #121214
+  );
+  border: 1px solid rgba(184, 165, 116, 0.3);
+  border-left: 4px solid #8b1e1f;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.protagonist-portrait {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(184, 165, 116, 0.3);
+  background: #101010;
+}
+
+.protagonist-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+.protagonist-copy h3 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #f3eee5;
+  margin: 12px 0;
+}
+
+.protagonist-subtitle {
+  color: #b8a574;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(184, 165, 116, 0.2);
+}
+
+.protagonist-description {
+  margin: 24px 0;
+}
+
+.protagonist-description p {
+  color: #cfcfcf;
+  line-height: 1.8;
+}
+
+.protagonist-description p + p {
+  margin-top: 18px;
+}
+
+
+/* Protagonist - Responsive Layout */
+
+@media (max-width: 768px) {
+
+  .protagonist-profile {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .protagonist-portrait {
+    max-width: 160px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .protagonist-copy h3 {
+    font-size: 2rem;
+  }
+
+  .protagonist-section {
+    margin-top: 40px;
+  }
+
+}
+
+
+/* ========================================
+   Character Group Layout
+======================================== */
+
+.character-group {
+  margin-top: 60px;
+  scroll-margin-top: 100px;
+}
+
+.character-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+
+/* Character Profile Cards */
+
+.character-profile-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 16px;
+
+  background: linear-gradient(
+    135deg,
+    #191816,
+    #121214
+  );
+
+  border: 1px solid rgba(184, 165, 116, 0.3);
+  border-left: 3px solid #8b1e1f;
+
+  text-decoration: none;
+  color: #f3eee5;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.character-profile-content {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+
+.character-profile-portrait {
+  margin: 0;
+  overflow: hidden;
+  background: #101010;
+  border: 1px solid rgba(184, 165, 116, 0.3);
+}
+
+.character-profile-portrait img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+.character-profile-info {
+  min-width: 0;
+}
+
+.character-profile-info h3 {
+  font-family: 'Cinzel', serif;
+  font-size:  1.5rem;
+  color: #f3eee5;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.character-profile-role {
+  color: #b8a574;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.character-narrative-image {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin: 24px 0;
+    overflow: hidden;
+    background: #101010;
+    border: 1px solid rgba(184, 165, 116, 0.25);
+}
+
+.character-narrative-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Character Profile Footer */
+
+.character-profile-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding-top: 10px;
+
+  border-top: 1px solid rgba(184, 165, 116, 0.2);
+
+  color: #b8a574;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.profile-arrow {
+  font-size: 1.3rem;
+  transition: transform 0.3s ease;
+}
+
+/* Character Profile Interaction */
+
+.character-profile-card:hover,
+.character-profile-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: #b8a574;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+.character-profile-card:hover .profile-arrow,
+.character-profile-card:focus-visible .profile-arrow {
+  transform: translateX(5px);
+}
+
+.character-profile-card:focus-visible {
+  outline: 2px solid #b8a574;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .character-profile-card,
+  .profile-arrow {
+    transition: none;
+  }
+
+  .character-profile-card:hover,
+  .character-profile-card:focus-visible,
+  .character-profile-card:hover .profile-arrow,
+  .character-profile-card:focus-visible .profile-arrow {
+    transform: none;
+  }
+
+}
+
+
+/* Character Directory - Responsive Layout */
+
+@media (max-width: 768px) {
+
+  .character-profile-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .character-group {
+    margin-top: 40px;
+  }
+
+  .character-profile-card {
+    padding: 20px;
+  }
+
+  .character-profile-portrait {
+    max-width: 140px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .character-profile-card {
+    padding: 16px;
+  }
+
+  .character-profile-content {
+    gap: 14px;
+  }
+
+  .character-profile-footer {
+    font-size: 0.65rem;
+  }
+
+}
+
+/* Household Staff Profile */
+
+.household-staff-card {
+  grid-column: 1 / -1;
+}
+
+
+/* ========================================
+   INDIVIDUAL CHARACTER PROFILES
+======================================== */
+
+.individual-profile {
+    width: min(90%, 1120px);
+    margin: 0 auto;
+    padding: 60px 0 80px;
+}
+
+/* Return Navigation */
+
+.profile-return {
+    margin-bottom: 28px;
+}
+
+.profile-return a {
+    color: #b8a574;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.profile-return a:hover {
+    color: #f3eee5;
+}
+
+/* Character Introduction */
+
+.individual-character-hero {
+    padding: 32px;
+    background: linear-gradient(
+        135deg,
+        #191816,
+        #121214
+    );
+    border: 1px solid rgba(184, 165, 116, 0.3);
+    border-left: 4px solid #8b1e1f;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.individual-hero-content {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+}
+
+/* Character Portrait */
+
+.individual-character-portrait {
+    margin: 0;
+    overflow: hidden;
+    background: #101010;
+    border: 1px solid rgba(184, 165, 116, 0.3);
+}
+
+.individual-character-portrait img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Character Introduction Typography */
+
+.individual-character-copy h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: #f3eee5;
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.individual-character-tagline {
+    color: #b8a574;
+    font-size: 1.05rem;
+    font-style: italic;
+}
+
+.individual-character-summary {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(184, 165, 116, 0.2);
+}
+
+.individual-character-summary p {
+    color: #cfcfcf;
+    line-height: 1.8;
+}
+
+/* Character Information */
+
+.individual-character-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 28px 0 0;
+    padding-top: 24px;
+    border-top: 1px solid rgba(184, 165, 116, 0.25);
+}
+
+.individual-character-facts div {
+    padding: 0 20px;
+}
+
+.individual-character-facts div:first-child {
+    padding-left: 0;
+}
+
+.individual-character-facts div + div {
+    border-left: 1px solid rgba(184, 165, 116, 0.2);
+}
+
+.individual-character-facts dt {
+    color: #b8a574;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.individual-character-facts dd {
+    margin: 8px 0 0;
+    color: #f3eee5;
+    font-size: 0.95rem;
+}
+
+/* Responsive Character Profiles */
+
+@media (max-width: 768px) {
+
+    .individual-profile {
+        padding: 40px 0 60px;
+    }
+
+    .individual-character-hero {
+        padding: 24px;
+    }
+
+    .individual-hero-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .individual-character-portrait {
+        width: 100%;
+        max-width: 180px;
+        margin: 0 auto;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .individual-character-facts {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .individual-character-facts div {
+        padding: 12px 0;
+    }
+
+    .individual-character-facts div + div {
+        border-left: none;
+        border-top: 1px solid rgba(184, 165, 116, 0.2);
+    }
+
+}
+
+
+/* Character Profile Section Navigation */
+
+.individual-profile-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 18px 24px;
+    background: #151515;
+    border: 1px solid rgba(184, 165, 116, 0.2);
+}
+
+.individual-profile-navigation a {
+    color: #b8a574;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.individual-profile-navigation a:hover,
+.individual-profile-navigation a:focus-visible {
+    color: #f3eee5;
+}
+
+@media (max-width: 600px) {
+
+    .individual-profile-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        text-align: center;
+        gap: 20px;
+    }
+
+}
+
+
+/* ========================================
+   INDIVIDUAL PROFILE CONTENT SECTIONS
+======================================== */
+
+.individual-profile-section {
+    margin-top: 60px;
+    scroll-margin-top: 110px;
+}
+
+/* Section Heading */
+
+.individual-section-heading {
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(184, 165, 116, 0.25);
+}
+
+.individual-section-heading h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    color: #f3eee5;
+    line-height: 1.3;
+    margin-top: 10px;
+}
+
+/* Section Content */
+
+.individual-section-content {
+    max-width: 900px;
+}
+
+.individual-section-content p {
+    color: #cfcfcf;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.individual-section-content p + p {
+    margin-top: 20px;
+}
+
+/* Responsive Content Sections */
+
+@media (max-width: 768px) {
+
+    .individual-profile-section {
+        margin-top: 40px;
+    }
+
+    .individual-section-content p {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* Character Personality Traits */
+
+.character-trait-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.character-trait {
+    padding: 24px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #191816,
+        #121214
+    );
+    border: 1px solid rgba(184, 165, 116, 0.25);
+    border-top: 2px solid #b8a574;
+}
+
+.character-trait h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.15rem;
+    color: #b8a574;
+    margin-bottom: 12px;
+}
+
+.character-trait p {
+    color: #cfcfcf;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Responsive Personality Traits */
+
+@media (max-width: 600px) {
+
+    .character-trait-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .character-trait {
+        padding: 18px;
+    }
+
+}
+
+
+/* ========================================
+   CHARACTER RELATIONSHIPS
+======================================== */
+
+.character-relationship-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.character-relationship {
+    padding: 24px;
+    background: linear-gradient(
+        135deg,
+        #191816,
+        #121214
+    );
+    border: 1px solid rgba(184, 165, 116, 0.25);
+    border-left: 3px solid #8b1e1f;
+}
+
+.relationship-category {
+    color: #b8a574;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.character-relationship h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+    color: #f3eee5;
+    margin-bottom: 6px;
+}
+
+.relationship-role {
+    color: #b8a574;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.relationship-description {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(184, 165, 116, 0.2);
+}
+
+.relationship-description p {
+    color: #cfcfcf;
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+
+    .character-relationship {
+        padding: 18px;
+    }
+
+}
+
+/* Bottom Profile Navigation */
+
+.profile-bottom-navigation {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(184, 165, 116, 0.25);
+}
+
+.profile-bottom-navigation a {
+    color: #b8a574;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.profile-bottom-navigation a:hover,
+.profile-bottom-navigation a:focus-visible {
+    color: #f3eee5;
+}
+
+@media (max-width: 768px) {
+    .character-relationship-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.character-relationship:only-child {
+    grid-column: 1 / -1;
+}
